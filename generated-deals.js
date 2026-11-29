@@ -76,12 +76,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-e6413e87e018",
+    "id": "news-4e908a315a12",
     "date": "November 28, 2026",
-    "publishedISO": "2026-11-28T04:50:00+00:00",
+    "publishedISO": "2026-11-28T16:01:48+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Mark Pope buyout, contract details: How much it would cost Kentucky to fire coach after loss to Wichita State",
+    "headline": "Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -90,8 +90,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "CBS Sports",
-    "summary": "Mark Pope buyout, contract details: How much it would cost Kentucky to fire coach after loss to Wichita State CBS Sports",
+    "sourceName": "Yahoo Finance",
+    "summary": "Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn Yahoo Finance",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -108,7 +108,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa004Q25tOHRGcXMzQXVhX1k1azBBQkhra19LeU9VVnY2aXNQZWhpaERWZEdVbDg2dUExUU8zc05yV0NtTzlwejBjdGYya3h3VVpQazNBaW9nLWFGdXhpN051eGY3LXV2blp4TjZsWXZJMlV5LURqT3lVWERRdnBZSFJ5cUZoYXdtRV9PYTJPRktuWGFGa2c?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNamdvY3VveEZ5NkswYVdlcW9zWGJ1M1dqOEx1RVZRN05OSEVGazBjSlgyckI3ejNzZXJrRnhBd0djbDhiVl9TUXpKR0pfWUlJY0JCN0U2d1ZDREVvaDlMUGdMMzZoNG1FUTdCTkQ2Nm92cDdaSEFfSlJfczZfdzE1TWpMUzhZd2RTR183cFpDNHZjZE1HbnVJ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -151,12 +151,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-293285829bf8",
-    "date": "November 27, 2026",
-    "publishedISO": "2026-11-27T15:00:26+00:00",
-    "acquirer": "Altria’s Potential",
-    "target": "Imperial Brands Is ‘No Doubt Accretive,’ Says Stifel",
-    "headline": "Altria’s Potential Acquisition Of Imperial Brands Is ‘No Doubt Accretive,’ Says Stifel",
+    "id": "news-e6413e87e018",
+    "date": "November 28, 2026",
+    "publishedISO": "2026-11-28T04:50:00+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Mark Pope buyout, contract details: How much it would cost Kentucky to fire coach after loss to Wichita State",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -165,8 +165,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Yahoo Finance",
-    "summary": "Altria’s Potential Acquisition Of Imperial Brands Is ‘No Doubt Accretive,’ Says Stifel Yahoo Finance",
+    "sourceName": "CBS Sports",
+    "summary": "Mark Pope buyout, contract details: How much it would cost Kentucky to fire coach after loss to Wichita State CBS Sports",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -183,12 +183,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVHRNM3dJNWtST3RONXRjbFN2MzJJaEE3cFpBdVp0ZGxqaWJJdENxTFVIaHI4VlhTNFptSkstT1hORDZwRUtLSVhMQjNtQkJfSzFKMU83LU1Ub3V4dEx6RnRuQzNDRXVlUHo4Tk0zUjRWYjhrUkIxLUU2MWcxeDdwT0FxTWcwRks5RDd6SFlhY2k2VXp3ZXMyUnEzcG5BdGg5WlRLMWZyNjU3QlZud1E?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa004Q25tOHRGcXMzQXVhX1k1azBBQkhra19LeU9VVnY2aXNQZWhpaERWZEdVbDg2dUExUU8zc05yV0NtTzlwejBjdGYya3h3VVpQazNBaW9nLWFGdXhpN051eGY3LXV2blp4TjZsWXZJMlV5LURqT3lVWERRdnBZSFJ5cUZoYXdtRV9PYTJPRktuWGFGa2c?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Nov 27, 2026"
+        "date": "Nov 28, 2026"
       },
       {
         "stage": "Terms verified",
@@ -903,7 +903,7 @@ window.generatedDeals = [
   {
     "id": "news-f1d1e4f5d188",
     "date": "November 24, 2026",
-    "publishedISO": "2026-11-24T21:23:00+00:00",
+    "publishedISO": "2026-11-24T21:24:21+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
     "headline": "Tesla-SpaceX Merger: The AI Logic, Valuation Math, and Risks",
@@ -1009,81 +1009,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMjhrZjFrSnQxNHQyNEM0dFEtRUVWYXFydjZ0OW1lZTF0aUp5ZWMxd1MzS3Z5RVBRNThFZTVDNUljNElaamp6WTU2T3g3anlFZmR3QVNPVlJXcFZMYlM0TlFpTEFxbU1OWFFlYnZzaExBM1ZFRlhTb3cwM0IyeUZxbg?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Nov 24, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-43fb008ec280",
-    "date": "November 24, 2026",
-    "publishedISO": "2026-11-24T17:48:16+00:00",
-    "acquirer": "Your guide to the Disney+",
-    "target": "Hulu",
-    "headline": "Your guide to the Disney+ and Hulu merger: When it's coming, what to expect, and how much it will cost",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Mashable",
-    "summary": "Your guide to the Disney+ and Hulu merger: When it's coming, what to expect, and how much it will cost Mashable",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNXJPTWU3QmxlTnc1MkpTckJqUjFfZ2t5Vkc3OTQxLWhwR1FPeHV5c0g1WndDNURjQ0lKV0YtNXFTUG1ialNqS2ZoUFlfRml3RWZpM1R6dkRveVdRQllXVVJvUWZKWldYOGtTcUp2aG56M016SUpEMTNxdlFaSTNUQ1JJMA?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -2101,12 +2026,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-32e6fb124990",
+    "id": "news-c68ac246097b",
     "date": "November 23, 2026",
-    "publishedISO": "2026-11-23T12:40:00+00:00",
+    "publishedISO": "2026-11-23T15:54:50+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "CrowdStrike-Zscaler merger brings nine Israeli cyber companies under one corporate roof",
+    "headline": "Backcountry acquires winter sports retailer Christy Sports",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -2115,8 +2040,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "CTech",
-    "summary": "CrowdStrike-Zscaler merger brings nine Israeli cyber companies under one corporate roof CTech",
+    "sourceName": "Retail Dive",
+    "summary": "Backcountry acquires winter sports retailer Christy Sports Retail Dive",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -2133,7 +2058,82 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52LUotSEFUMlc5LVZrRGNqY2FHZTdxbGUxanJuZENKQjgxOTRmRHBLcl80Uy0zNnlZbWRzbV9HSV93Vi11XzhHenQ2OEdiOHhIazduNGJwdG5fZ09ROU44U1IxbTZRX2M?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNejBsQlFodkxrdmNJOTNqbEcwcS1WVFFwRHZmLUdCeGJqUGV2QU5xbzlyTnk1OG45ZVVRNndpVVFqU050YWRCT2I2UGU3Zm5jWHlNTW52YlJCckZTSXJ4d2lyZHZPdDY0QjgyZ0ZWb2UwMFVkMUxuelp0NWd2U2VFTzRTdlE4b3VtZnVrSi1XSkN4Zw?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Nov 23, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-b524c4fcf380",
+    "date": "November 23, 2026",
+    "publishedISO": "2026-11-23T12:58:28+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "The New York Public Library Acquires Archive of Isabel Allende",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "The New York Public Library",
+    "summary": "The New York Public Library Acquires Archive of Isabel Allende The New York Public Library",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNElTMGQySWRvM09nX1c5RGhuc1ZVNkwwU1Nodmp4Tl85UEFUdmhycXlNR0paWVc2NjZfT2I4cnAzdC1pbkt4a0ZHQTRDbVpDRm15dk5WY1k0ME43U2VVQ1Rwc1VIU3J1akFkY3FHcURvMUhlbFpsSWMtbDM5Q1I4eEZ6ckMtQTUwQUE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
