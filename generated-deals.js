@@ -1,12 +1,12 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
-    "id": "news-768295181996",
-    "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T23:45:11+00:00",
+    "id": "news-b5eb3f72b438",
+    "date": "December 4, 2026",
+    "publishedISO": "2026-12-04T15:31:45+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "National rail merger draws NJ warning signs",
+    "headline": "CNN employees accept buyout offers after close of merger",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -15,8 +15,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "NJ Spotlight News",
-    "summary": "National rail merger draws NJ warning signs NJ Spotlight News",
+    "sourceName": "The Atlanta Journal-Constitution",
+    "summary": "CNN employees accept buyout offers after close of merger The Atlanta Journal-Constitution",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -33,12 +33,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTnA2M21EUWw0YU5wTmFvcmxuSi1lRXhSdkprVjVIVG00cm45ZHg1Zkx1X014TW1JTGx6TEZ5T25TUmg1VXhoYjFlTnh0Y25XMDk3eTVjYnlDSGx4ZFAxbHE4NExxQ2JhU0dBNGpzSmVONWxKajczTHlNQjhwb3dpWGNFLVlkbGZIN2cxRw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WRzA3NHNXMU45TG42Um90cjFOTW8xZVNrWnhONEEzZEVSNk9peGdDT3p6ckNWekl4TE9abkxPMU9tVTMzU2pkMmFWY1V1dHZqWmFjWHFzcHVkY1ZBTmVBV1duWC1TbldxYzR6dlIyWHNnaWNuX3JlRHQ2QXk?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 3, 2026"
+        "date": "Dec 4, 2026"
       },
       {
         "stage": "Terms verified",
@@ -76,12 +76,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-30376ca051fa",
+    "id": "news-768295181996",
     "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T22:29:26+00:00",
+    "publishedISO": "2026-12-03T23:45:11+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "University of Arkansas System board green-lights merger plans with National Park College",
+    "headline": "National rail merger draws NJ warning signs",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -90,8 +90,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Higher Ed Dive",
-    "summary": "University of Arkansas System board green-lights merger plans with National Park College Higher Ed Dive",
+    "sourceName": "NJ Spotlight News",
+    "summary": "National rail merger draws NJ warning signs NJ Spotlight News",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -108,7 +108,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWkNRZ3RzWm00X3VzQ1VlUjZwc1BXZXpPc0UzbnNTLVBFc2RnU2JPUVpSZ3VacHoxTGIzbEF5alY0ckx2N0RaNjhSOVNTYWJqMFgzWExEbjNWRFlDZk9hVUZpclFDamR2dnRGS3dqcTNVMm5ialo3dFJQTnduQUV5MnFWUzhnYm5PQlo5SWFSYS1rajJrZFFRVVFxellXSFZoRW9ZOE16MGt6VjRWZlNIM2lUUnFzRWst?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTnA2M21EUWw0YU5wTmFvcmxuSi1lRXhSdkprVjVIVG00cm45ZHg1Zkx1X014TW1JTGx6TEZ5T25TUmg1VXhoYjFlTnh0Y25XMDk3eTVjYnlDSGx4ZFAxbHE4NExxQ2JhU0dBNGpzSmVONWxKajczTHlNQjhwb3dpWGNFLVlkbGZIN2cxRw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -751,12 +751,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-4fde692f87ed",
-    "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T00:24:00+00:00",
+    "id": "news-afdbad5e845b",
+    "date": "December 2, 2026",
+    "publishedISO": "2026-12-02T22:00:00+00:00",
     "acquirer": "FTC and states sue to block Cintas' $5.5 billion",
-    "target": "uniform rival UniFirst",
-    "headline": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst",
+    "target": "rival UniFirst",
+    "headline": "FTC and states sue to block Cintas' $5.5 billion acquisition of rival UniFirst",
     "valueBillions": 5.5,
     "sector": "M&A news",
     "countries": [
@@ -765,8 +765,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "CNBC",
-    "summary": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst CNBC",
+    "sourceName": "Reuters",
+    "summary": "FTC and states sue to block Cintas' $5.5 billion acquisition of rival UniFirst Reuters",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -783,12 +783,87 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMm9MNUlWX2JaQ2tmU1ZmYkE5YmRiYlVLVVhLRkxTYTJFbktEX000dzN6UXliTkYwTThWYWxBcExuZjhmWjh4LXNfZUhtVnlpa2thV1JBdllNM2FaaXgzckZoZURJdk5Ldy04VlpJd3VrSGNyQ1EzOXFIZ21sY3RUOXgtTVlOMFZrRkVvZVlYRHpBNmF3RW55Z0pMQjVORUplZHJtVUVQOFlYc0FhN193aTJpekFZREFCYkhfbXEteXB5b2PSAcgBQVVfeXFMTU9EeXR3SjZvSUppTVl0QnE3aWJlY0FtS0t3TENwZWZZd1dkUXZrcVREcGMzQy1ESGJmZ3hKa2JSaWNXYXBUZUJlVWd6OG1TRkNpWWxYTkdkLVZvdkRCbnNPbUR0UFk2cEZBaUZQcHJpbmIxX1VWQWIyUFZGVE5wRzlJbDJIeGthQll1ZF8xMVczLWtaMG5KVXp0YmpON2lJZWNSU3V4QUF4VFo1MUR2eG44YzdxRFFqSElFZHM4Z085SnJTeXBXQ18?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWXJCNmdudDlvenFpVVo4dnJCU0tfTHpHOVB0OFNYUDJacEtuWFhMSExMWEc2SHd0T2pVZmhUcXZOU1pWWFlMSlZhbjhzSEdtQ1Rld240Q1VySHIyaDVkUGlKX1RGLVFqV1JFblNhdTJZRGxheEFkWEx0Zkk2WG1RVFNQRHpZUEV3SkktSnlPSTJNQ1FqWG0zYUctd0JzN2JxQVJpcQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 3, 2026"
+        "date": "Dec 2, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-8300ab0b06df",
+    "date": "December 2, 2026",
+    "publishedISO": "2026-12-02T14:05:07+00:00",
+    "acquirer": "Exclusive: Fender’s Justin Norvell on the",
+    "target": "G&L",
+    "headline": "Exclusive: Fender’s Justin Norvell on the acquisition of G&L",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Premier Guitar",
+    "summary": "Exclusive: Fender’s Justin Norvell on the acquisition of G&L Premier Guitar",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NV1VfUWFsV05LYzg5LUNnMDZJMmlhTjJHTUxfa1h4UDNXcWpYR0RpU0lTOTc4b2JORzh1Vm53eUlLRTBsbVh3dS1MVDNJUC02S3FZejUxVjl1OUpkVkhHX1U1dHJhRWw0ZDhrS1VvSHJJVkJwVWc?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 2, 2026"
       },
       {
         "stage": "Terms verified",
@@ -1309,81 +1384,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcGVlbXZ2TWZxdFcxM1VkVHg1MnVJMHAtNXhHNWdEdVI4c3pTYTZEdW5FQXlCdnVmaXRfendhUXY3T1FVcWxUTWREMEJ6NEpRRVdXUlBHYjY5NXVPaFpNeUtTRHpLZmFyVk50ZVMzYXhkMkY0c3Z2eW1hVVFGUXJhcEV4Q3BqcmFaUXc4?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Nov 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-02ddbbb164e1",
-    "date": "November 30, 2026",
-    "publishedISO": "2026-11-30T21:04:00+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Investor's Business Daily",
-    "summary": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX Investor's Business Daily",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Tm1OMS1ZX1NwVUwwOTloUHJVZTFKUFVsc05IZjVpc0pMWnFVRzlRcVZvVFhHQ3JCSVpEWXVIQUpFblptMmdOVVhTLUdndVk4dndFckhZOFVzdVNNcXBDdmNZTDhuSUFwcjlFcU4wQXBJdVBKRVc1MmRBYw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -2026,6 +2026,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-452fac6871c9",
+    "date": "November 30, 2026",
+    "publishedISO": "2026-11-30T03:32:00+00:00",
+    "acquirer": "SpaceX",
+    "target": "Tesla near all-stock",
+    "headline": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Yahoo Finance",
+    "summary": "SpaceX and Tesla near all-stock merger deal, WSJ reports Yahoo Finance",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGZRVmU5SjNER0dTcGh1NmZuV3pZUHdDcHljZDlZcXVZb21lb2dzbXVPSHhuUl9fWGJiZ3pHb2ZOcXVCclVoNmhNRjRjd2VMRDU4YXhka3RPM191NUZWc0lEd1NWZXllTFZ0NFYxZUpGUWtvMENQTmxIV0Q3MG9kOThWU2hPdXZnNlo1eDRJbVF4NzFiT282R2Vjaw?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Nov 30, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-14733baba52a",
     "date": "November 29, 2026",
     "publishedISO": "2026-11-29T22:27:00+00:00",
@@ -2139,81 +2214,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Nov 29, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-e9ed25495de5",
-    "date": "November 28, 2026",
-    "publishedISO": "2026-11-28T11:10:32+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Medicube Owner APR Corp Acquires Dr. Melaxin",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "The Business of Fashion",
-    "summary": "Medicube Owner APR Corp Acquires Dr. Melaxin The Business of Fashion",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0M0Qk1zNTBJZnBSeUVReXk2akU1VVZSSGVqUWpWQ0VEX2lvRkFYQTJNdkZDdldjQ3FZdS00VEhWRGJ4Q0NiZVhfeHFWdlozRmFrSjdPZ0RNY2taWi0zVmdPNHJETjhhM2c3QmszcFF2Q3NUbndHMERLeFlNd1JjUQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Nov 28, 2026"
       },
       {
         "stage": "Terms verified",
