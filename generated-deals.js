@@ -1,12 +1,12 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
-    "id": "news-c3f89c4e2d3c",
-    "date": "December 6, 2026",
-    "publishedISO": "2026-12-06T06:09:39+00:00",
+    "id": "news-b5eb3f72b438",
+    "date": "December 4, 2026",
+    "publishedISO": "2026-12-04T15:31:45+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
+    "headline": "CNN employees accept buyout offers after close of merger",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -15,8 +15,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "WSJ",
-    "summary": "The Board Ties Complicating a Potential SpaceX-Tesla Merger WSJ",
+    "sourceName": "The Atlanta Journal-Constitution",
+    "summary": "CNN employees accept buyout offers after close of merger The Atlanta Journal-Constitution",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -33,12 +33,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZG95dDBYOWo3eEdYQWRpU2ZMMFJhUE9STnhZYTZPWnFDdV9pUHpuMDFYbVRIcGRnSnAyajBHV2R2TUE5UUpFOWlDRjZ3UWhCMXB4MHc3UWFCR2NtclJXU2pubDJBQ29TR3JtQ2d5R1NSNkJzeG9wZllCekFQTzRCQjNnZE5TOHFucWpFUTFjZ1l3SFNkazE5ZA?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WRzA3NHNXMU45TG42Um90cjFOTW8xZVNrWnhONEEzZEVSNk9peGdDT3p6ckNWekl4TE9abkxPMU9tVTMzU2pkMmFWY1V1dHZqWmFjWHFzcHVkY1ZBTmVBV1duWC1TbldxYzR6dlIyWHNnaWNuX3JlRHQ2QXk?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 6, 2026"
+        "date": "Dec 4, 2026"
       },
       {
         "stage": "Terms verified",
@@ -76,12 +76,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-b5eb3f72b438",
+    "id": "news-76de924a528a",
     "date": "December 4, 2026",
-    "publishedISO": "2026-12-04T15:31:45+00:00",
+    "publishedISO": "2026-12-04T09:44:14+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "CNN employees accept buyout offers after close of merger",
+    "headline": "Tesla leaves shareholders in the dark on potential SpaceX merger",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -90,8 +90,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "The Atlanta Journal-Constitution",
-    "summary": "CNN employees accept buyout offers after close of merger The Atlanta Journal-Constitution",
+    "sourceName": "Yahoo Finance",
+    "summary": "Tesla leaves shareholders in the dark on potential SpaceX merger Yahoo Finance",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -108,7 +108,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WRzA3NHNXMU45TG42Um90cjFOTW8xZVNrWnhONEEzZEVSNk9peGdDT3p6ckNWekl4TE9abkxPMU9tVTMzU2pkMmFWY1V1dHZqWmFjWHFzcHVkY1ZBTmVBV1duWC1TbldxYzR6dlIyWHNnaWNuX3JlRHQ2QXk?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXAydUJ4bzRnclJsSVpmQ2RiV0NXaUhnSndRZG9STngzQ1FvRXhCQ3NIeVExV0loYnZrWHJrS3AtcHBaSnN3UnpGdDhMSjZBRVlJOWpjSE1Qam9GU212Z1FFOTgyQjVYdzVqcENMaTBKQXRGNTVob0FyVVJrSDg4aHd5cDlaZVc4SFF3THZpbmFJcUFEQjZZajVpUGFDM0wxYXhjYTVrTTlvT2d4cXBBSllUMnMwcjJYU3RKM1hwanh2UQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -226,12 +226,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-8b40c60adc24",
+    "id": "news-30376ca051fa",
     "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T21:36:46+00:00",
+    "publishedISO": "2026-12-03T22:29:26+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+    "headline": "University of Arkansas System board green-lights merger plans with National Park College",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -240,8 +240,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "CNBC",
-    "summary": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX CNBC",
+    "sourceName": "Higher Ed Dive",
+    "summary": "University of Arkansas System board green-lights merger plans with National Park College Higher Ed Dive",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -258,7 +258,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVHliODZTc1NMZERUUkFoS0FldElBWEZYOGpEQk16TWNtUERwdVAwc01aaVBVMjN3MkpxYXJ6V2QzTkxOaS1SYktld2dsVDhhX084ZTJNNUbSAV5BVV95cUxNRExUbjFyTGZuSnhLRk9JZXBaUk1hMHhOTWktVXVDYjNiTDA3dTVQWmY3dXpCX0F6Nm84dDNwb1A3TVkzM2lJZkg4UTVBYWZXa1RITHgtT2xxTkxIWHNR?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWkNRZ3RzWm00X3VzQ1VlUjZwc1BXZXpPc0UzbnNTLVBFc2RnU2JPUVpSZ3VacHoxTGIzbEF5alY0ckx2N0RaNjhSOVNTYWJqMFgzWExEbjNWRFlDZk9hVUZpclFDamR2dnRGS3dqcTNVMm5ialo3dFJQTnduQUV5MnFWUzhnYm5PQlo5SWFSYS1rajJrZFFRVVFxellXSFZoRW9ZOE16MGt6VjRWZlNIM2lUUnFzRWst?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -301,12 +301,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-a805360f8598",
+    "id": "news-8b40c60adc24",
     "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T18:56:33+00:00",
+    "publishedISO": "2026-12-03T21:36:46+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "FTC challenges Cintas-UniFirst merger on antitrust grounds",
+    "headline": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -315,8 +315,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Transport Topics",
-    "summary": "FTC challenges Cintas-UniFirst merger on antitrust grounds Transport Topics",
+    "sourceName": "CNBC",
+    "summary": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX CNBC",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -333,7 +333,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WN0UzOXRmSTNnRUg4b2xSdXBjN1hZVU93TU9EbE9Ld1E3aVBHUklDOUl5WXZTWkdvc2hUclZvMFQwTng5Q3cwZUYwMGlJS0hUQzUxMlUwR2FjUlRwUmhHVDVzQmhndVltT3lXZGdn?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVHliODZTc1NMZERUUkFoS0FldElBWEZYOGpEQk16TWNtUERwdVAwc01aaVBVMjN3MkpxYXJ6V2QzTkxOaS1SYktld2dsVDhhX084ZTJNNUbSAV5BVV95cUxNRExUbjFyTGZuSnhLRk9JZXBaUk1hMHhOTWktVXVDYjNiTDA3dTVQWmY3dXpCX0F6Nm84dDNwb1A3TVkzM2lJZkg4UTVBYWZXa1RITHgtT2xxTkxIWHNR?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -901,6 +901,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-6e43dbfeaafa",
+    "date": "December 2, 2026",
+    "publishedISO": "2026-12-02T15:05:00+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "How Much Could SpaceX Pay for Tesla Stock in a Merger?",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Barron's",
+    "summary": "How Much Could SpaceX Pay for Tesla Stock in a Merger? Barron's",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTRW4xVjBvZU5SV0ZqYTBjZHZMWmN0aDlYRjB2RFdNOFlKdFZZV0xrcUVMQzVvS3FQMUYzempuZzdYMURSUUVLTTlrcUxfeWVLQ3l2YnotVXlzbDk0dFl5enhfS193RmJMWHBfczhKSHBkOER6OXpjS09ZWjVGZw?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 2, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-a8008d208dad",
     "date": "December 2, 2026",
     "publishedISO": "2026-12-02T12:08:09+00:00",
@@ -915,8 +990,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Bloomberg.com",
-    "summary": "Musk’s SpaceX-Tesla Merger Fails the Acid Test Bloomberg.com",
+    "sourceName": "Bloomberg",
+    "summary": "Musk’s SpaceX-Tesla Merger Fails the Acid Test Bloomberg",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1089,81 +1164,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 2, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-4ec50d0f8f0a",
-    "date": "December 1, 2026",
-    "publishedISO": "2026-12-01T21:17:27+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "CT Settles With Hartford HealthCare On Merger Deal",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "CT News Junkie",
-    "summary": "CT Settles With Hartford HealthCare On Merger Deal CT News Junkie",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOWNuelNJdzVWVW1zeG1qTE5MRHlOVldpeWFlYWtyWTFTOFFnV2tuWTI1SjhPRy16M1RIRl9xMkZsS3VWaFltR3IwUmljX05GYjliVGhmcTE3bmJGb0RFcmdnMUpqQ2VsaW1pTzZTQWxiY1pjTjRwNVR6ekZDLXhqTVlRSmlZWlJZTVBQWnNIRGM?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 1, 2026"
       },
       {
         "stage": "Terms verified",
@@ -1459,81 +1459,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Tm1OMS1ZX1NwVUwwOTloUHJVZTFKUFVsc05IZjVpc0pMWnFVRzlRcVZvVFhHQ3JCSVpEWXVIQUpFblptMmdOVVhTLUdndVk4dndFckhZOFVzdVNNcXBDdmNZTDhuSUFwcjlFcU4wQXBJdVBKRVc1MmRBYw?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Nov 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-307d55ad9aea",
-    "date": "November 30, 2026",
-    "publishedISO": "2026-11-30T20:48:48+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Tesla–SpaceX merger premium scenarios: what Tesla holders could gain",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Yahoo Finance",
-    "summary": "Tesla–SpaceX merger premium scenarios: what Tesla holders could gain Yahoo Finance",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb3RCQWpOWkhQNmRfQnU2ODNjR2FUNkRlV3dPVXRLb1dleHhvR3o2Ri01VUtmdEJyczZDUWpoaXRrZDFMTFpCbEhmbEVhRmU3X2I4VzNySS04dzJEcHdQM3JGc0NwLVBEa2l6aGFXUEx6TkFHeU1aUjZDbHAySkxvUnJFcmlNSFN1OEtjaWQtMEZPNEJTWXhLWWNhOHo5a2FCSmtmbQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1909,6 +1834,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRHBCUDFQRGNZN21UYWlQYkdxbGFSN0gxYjhaNWhGRUZNajgtV3U5QXhwc21XQ3ZxYjdhRGJwN3o1ZTZGb0xsVUI4X19wRGthVUhHZy1fOGtmQlpTMDM5ZDJJWkhNODd2cHZTcnRfTE4zRER4OGcwYTVrT3hNSTZZNXhYQVBUU2RMcVlYbjRmOA?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Nov 30, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-c3f89c4e2d3c",
+    "date": "November 30, 2026",
+    "publishedISO": "2026-11-30T10:30:00+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "WSJ",
+    "summary": "The Board Ties Complicating a Potential SpaceX-Tesla Merger WSJ",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZG95dDBYOWo3eEdYQWRpU2ZMMFJhUE9STnhZYTZPWnFDdV9pUHpuMDFYbVRIcGRnSnAyajBHV2R2TUE5UUpFOWlDRjZ3UWhCMXB4MHc3UWFCR2NtclJXU2pubDJBQ29TR3JtQ2d5R1NSNkJzeG9wZllCekFQTzRCQjNnZE5TOHFucWpFUTFjZ1l3SFNkazE5ZA?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
