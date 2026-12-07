@@ -1,6 +1,156 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-5ff99a3327f1",
+    "date": "December 6, 2026",
+    "publishedISO": "2026-12-06T16:38:41+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Kyle Whittingham buyout: How much it cost Michigan to move on from veteran coach after just one season",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "CBS Sports",
+    "summary": "Kyle Whittingham buyout: How much it cost Michigan to move on from veteran coach after just one season CBS Sports",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZF8tRWJzc05CVGtNQmlOMnJEUUEydjlEd2dIUHMwUExWRjhoOWdfQ0RmM2tqbDA5UTF4TzdWSU9fWFdrdjZEQ1lxdy1LTmhhM3NQS2JrdlFTM1hKSlFHekFPMXhqR0hoRzZLRVloc1AxdVB3SXBCcHNyeHg2OTYyQXRudWJwWnVUOWJlSktkbEN6dHJXNXBkZ2IzR0Z5VDdwWVc2aDhnYw?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 6, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-3719ba94f0fb",
+    "date": "December 4, 2026",
+    "publishedISO": "2026-12-04T20:39:51+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Railroads’ proposed schedule for review of UP-SP merger terms would extend into 2028",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Trains Magazine",
+    "summary": "Railroads’ proposed schedule for review of UP-SP merger terms would extend into 2028 Trains Magazine",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdk9ZSEZzd0dlc0VuVTBTa1NBZlFGVjY3V1ZaLWNSMVh1UWVjVDZ2UG1DNnQ5RExTZlk2UTJ0UTF3bDFGYWwzdEhVeDBoY1NPaVV6N3E0clFSVDQtcGhhejk3aWVaYUpmNjZBZXlYcWxYeTlZR1ozMTFnNEhOOVpDbnFDMm9DUV9MT0l0VlFrOTJVbXRFeW51YW5ZT09WX05mdVFMS3NZUkhVaG9zcEhvd3ZBZ2ZvUDl5SUF4bWxvUQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 4, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-b5eb3f72b438",
     "date": "December 4, 2026",
     "publishedISO": "2026-12-04T15:31:45+00:00",
@@ -109,6 +259,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXAydUJ4bzRnclJsSVpmQ2RiV0NXaUhnSndRZG9STngzQ1FvRXhCQ3NIeVExV0loYnZrWHJrS3AtcHBaSnN3UnpGdDhMSjZBRVlJOWpjSE1Qam9GU212Z1FFOTgyQjVYdzVqcENMaTBKQXRGNTVob0FyVVJrSDg4aHd5cDlaZVc4SFF3THZpbmFJcUFEQjZZajVpUGFDM0wxYXhjYTVrTTlvT2d4cXBBSllUMnMwcjJYU3RKM1hwanh2UQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 4, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-7c296c638505",
+    "date": "December 4, 2026",
+    "publishedISO": "2026-12-04T03:09:00+00:00",
+    "acquirer": "Should You",
+    "target": "Tesla Stock Before a Possible SpaceX Merger?",
+    "headline": "Should You Buy Tesla Stock Before a Possible SpaceX Merger?",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Nasdaq",
+    "summary": "Should You Buy Tesla Stock Before a Possible SpaceX Merger? Nasdaq",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWtTMXdLQUhNN3hub29jeHF1aVpQVGU5MHp5WTFtdGFrX2ltOGtxQ05Sa2hoTE83RXpwcGV6aEY2Y0k3Rl9RakhwT0ZiS2I1R0FIa1FJX29SM1Y3TkZEYTFfTERzZTdjTTlIYWxWbl9WOVNNbUFRR0dxMUZjREpPZE9hdFBfQ2xj?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -451,81 +676,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-7ec2d862b815",
-    "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T17:59:00+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Why SpaceX Stockholders Won’t Like a Tesla Merger",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Barron's",
-    "summary": "Why SpaceX Stockholders Won’t Like a Tesla Merger Barron's",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OSkpzQ3Zrd0ZkT05BdHU0aWl4TWYtRXRTeDRDNF8tWV9OcmZobVFQX3Zfbk1XdkVYMjhLeUtld0t5R09EVTNMT1k3TUVnR3BoNWt0Ri1Hc1NqNWozNXF1S0h2eXhiVWtpc2FzaXNkYWplQ092N2FsRWJpQy1ZUQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 3, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-4eef6fb4edae",
     "date": "December 3, 2026",
     "publishedISO": "2026-12-03T16:24:34+00:00",
@@ -676,12 +826,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-901c8d241690",
+    "id": "news-cbb2b1f6cec0",
     "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T14:59:25+00:00",
+    "publishedISO": "2026-12-03T14:00:01+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Weapon Systems Acquisition: Military Services’ Requirements and Portfolio Management Reforms Risk Missing Goals",
+    "headline": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -690,8 +840,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "U.S. Government Accountability Office (.gov)",
-    "summary": "Weapon Systems Acquisition: Military Services’ Requirements and Portfolio Management Reforms Risk Missing Goals U.S. Government Accountability Office (.gov)",
+    "sourceName": "CNBC",
+    "summary": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely CNBC",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -708,7 +858,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kSEk1aW5rVTFRcDJZU2ZhZDJDZHBMYXJkRlNDc3JHc1pjWWdWdGkwN2NHMFl0OF9hN0lpVmxtUVdXX0taeDdOTy1uTzY3NE5SWmlPMg?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iekxlRkJHbDI1Nk41aVpQYWpxdUdrWXdSYXVwSjZNeEM3X2JJLUg5aUNuaWYydHFfNWxYNk9reGFhazZmcTZleE9YSEFaQnlIMTloYTlQb0ZIeEtwQnFzY0JQYU9rLXpKN1phMkI5RHRYeUYzVFVOVGx3Z9IBgAFBVV95cUxOaVVVSzRDaThpNnpGWHRfaXJFMGFBRHpKWlVrX0NaUFlOVjlOcW9MT280V1lpNlBKS2Q4YU9zUmk2MndDT1pfcjRGc0hyV25tWXUzRnNHWU1FTl9rYS1zVWxHLXhFZ0F5dGdYbGVCSmVEZllzVnFkejNnUEV1cGl5bw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -751,13 +901,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-cbb2b1f6cec0",
+    "id": "news-4fde692f87ed",
     "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T14:00:01+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
-    "valueBillions": null,
+    "publishedISO": "2026-12-03T00:24:00+00:00",
+    "acquirer": "FTC and states sue to block Cintas' $5.5 billion",
+    "target": "uniform rival UniFirst",
+    "headline": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst",
+    "valueBillions": 5.5,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -766,7 +916,7 @@ window.generatedDeals = [
     "crossBorder": false,
     "automated": true,
     "sourceName": "CNBC",
-    "summary": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely CNBC",
+    "summary": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst CNBC",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -783,7 +933,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iekxlRkJHbDI1Nk41aVpQYWpxdUdrWXdSYXVwSjZNeEM3X2JJLUg5aUNuaWYydHFfNWxYNk9reGFhazZmcTZleE9YSEFaQnlIMTloYTlQb0ZIeEtwQnFzY0JQYU9rLXpKN1phMkI5RHRYeUYzVFVOVGx3Z9IBgAFBVV95cUxOaVVVSzRDaThpNnpGWHRfaXJFMGFBRHpKWlVrX0NaUFlOVjlOcW9MT280V1lpNlBKS2Q4YU9zUmk2MndDT1pfcjRGc0hyV25tWXUzRnNHWU1FTl9rYS1zVWxHLXhFZ0F5dGdYbGVCSmVEZllzVnFkejNnUEV1cGl5bw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMm9MNUlWX2JaQ2tmU1ZmYkE5YmRiYlVLVVhLRkxTYTJFbktEX000dzN6UXliTkYwTThWYWxBcExuZjhmWjh4LXNfZUhtVnlpa2thV1JBdllNM2FaaXgzckZoZURJdk5Ldy04VlpJd3VrSGNyQ1EzOXFIZ21sY3RUOXgtTVlOMFZrRkVvZVlYRHpBNmF3RW55Z0pMQjVORUplZHJtVUVQOFlYc0FhN193aTJpekFZREFCYkhfbXEteXB5b2PSAcgBQVVfeXFMTU9EeXR3SjZvSUppTVl0QnE3aWJlY0FtS0t3TENwZWZZd1dkUXZrcVREcGMzQy1ESGJmZ3hKa2JSaWNXYXBUZUJlVWd6OG1TRkNpWWxYTkdkLVZvdkRCbnNPbUR0UFk2cEZBaUZQcHJpbmIxX1VWQWIyUFZGVE5wRzlJbDJIeGthQll1ZF8xMVczLWtaMG5KVXp0YmpON2lJZWNSU3V4QUF4VFo1MUR2eG44YzdxRFFqSElFZHM4Z085SnJTeXBXQ18?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -901,12 +1051,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-6e43dbfeaafa",
+    "id": "news-8300ab0b06df",
     "date": "December 2, 2026",
-    "publishedISO": "2026-12-02T15:05:00+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "How Much Could SpaceX Pay for Tesla Stock in a Merger?",
+    "publishedISO": "2026-12-02T14:05:07+00:00",
+    "acquirer": "Exclusive: Fender’s Justin Norvell on the",
+    "target": "G&L",
+    "headline": "Exclusive: Fender’s Justin Norvell on the acquisition of G&L",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -915,8 +1065,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Barron's",
-    "summary": "How Much Could SpaceX Pay for Tesla Stock in a Merger? Barron's",
+    "sourceName": "Premier Guitar",
+    "summary": "Exclusive: Fender’s Justin Norvell on the acquisition of G&L Premier Guitar",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -933,7 +1083,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTRW4xVjBvZU5SV0ZqYTBjZHZMWmN0aDlYRjB2RFdNOFlKdFZZV0xrcUVMQzVvS3FQMUYzempuZzdYMURSUUVLTTlrcUxfeWVLQ3l2YnotVXlzbDk0dFl5enhfS193RmJMWHBfczhKSHBkOER6OXpjS09ZWjVGZw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NV1VfUWFsV05LYzg5LUNnMDZJMmlhTjJHTUxfa1h4UDNXcWpYR0RpU0lTOTc4b2JORzh1Vm53eUlLRTBsbVh3dS1MVDNJUC02S3FZejUxVjl1OUpkVkhHX1U1dHJhRWw0ZDhrS1VvSHJJVkJwVWc?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1009,6 +1159,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDc0X0ZuV2hmUXRVNDdzcWkyYlJPTTRadHprNV8xaktscVkxWHVBemR3R2NRVWdlUHZISzZhZmFndHRmaDhYOTlaUHF2QkZIbVYyQWxJd3h2RnZTUF9ZdlBOcy13YkdUR011SzhuV0IyUl93MGpaWkJ2ekJ6ZWhSbFFWX28xdlAtek5HUlB5WnBxS0M2Ums5emFoQUE1TXZzU3c?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 2, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-17e6e4f038e2",
+    "date": "December 2, 2026",
+    "publishedISO": "2026-12-02T07:00:00+00:00",
+    "acquirer": "ASSA ABLOY´s",
+    "target": "Gunnebo Entrance Control completed",
+    "headline": "ASSA ABLOY´s acquisition of Gunnebo Entrance Control completed",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Assa Abloy",
+    "summary": "ASSA ABLOY´s acquisition of Gunnebo Entrance Control completed Assa Abloy",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSFlqYjVJN1JxQ3lTYjlvcGZiamY5eFVfVGdLZEV3Uko3bmFZdTRKbXd6aUVRbnJTMDE5eE5sZ0RpVFRURzM5cE50SFVkdjZrTllHZlk5WHJ0T2JXcmgxVFFuT2g1YVljNTFHWGxYalBLMllUOXhNYTZpQ0VOdlB0Zms1RzZqZ2c?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1989,231 +2214,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Nov 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-452fac6871c9",
-    "date": "November 30, 2026",
-    "publishedISO": "2026-11-30T03:32:00+00:00",
-    "acquirer": "SpaceX",
-    "target": "Tesla near all-stock",
-    "headline": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Yahoo Finance",
-    "summary": "SpaceX and Tesla near all-stock merger deal, WSJ reports Yahoo Finance",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGZRVmU5SjNER0dTcGh1NmZuV3pZUHdDcHljZDlZcXVZb21lb2dzbXVPSHhuUl9fWGJiZ3pHb2ZOcXVCclVoNmhNRjRjd2VMRDU4YXhka3RPM191NUZWc0lEd1NWZXllTFZ0NFYxZUpGUWtvMENQTmxIV0Q3MG9kOThWU2hPdXZnNlo1eDRJbVF4NzFiT282R2Vjaw?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Nov 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-14733baba52a",
-    "date": "November 29, 2026",
-    "publishedISO": "2026-11-29T22:27:00+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Australia's Challenger gets revised takeover offer from Japan's Daiichi Life unit, shares rise",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Reuters",
-    "summary": "Australia's Challenger gets revised takeover offer from Japan's Daiichi Life unit, shares rise Reuters",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZHpTTWZVTlF2eXFvOS0tQnBBQVRleGZ6V1FyVGlnNG9tOGxLZkJ6b1BkdnlGQUVmRnFkQXEzSVpYdmhoUDVJSzA3bVI0XzNCaVJzakc5T1ZYRWNJYTQxYnIwZ2NPS0JNOHRtaXJNZVMyZzg3ZHBKU2hRQkxCN1pjWlRWR3JIeW12TkwwOTc3STA5c0Ntaks1eHNEY3JuMDJsR0xtNk1wRVc1UENpUVExbGxrUWdMZ284MHlfNVlNQXpobFNpX25HOEVB?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Nov 29, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-ac186680bd15",
-    "date": "November 29, 2026",
-    "publishedISO": "2026-11-29T21:38:00+00:00",
-    "acquirer": "SpaceX",
-    "target": "Tesla Close In on",
-    "headline": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "WSJ",
-    "summary": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire WSJ",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Nov 29, 2026"
       },
       {
         "stage": "Terms verified",
