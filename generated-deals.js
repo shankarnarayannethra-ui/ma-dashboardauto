@@ -1,12 +1,12 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
-    "id": "news-59a7be828f16",
+    "id": "news-3f58dd13a28f",
     "date": "December 18, 2026",
-    "publishedISO": "2026-12-18T16:34:43+00:00",
-    "acquirer": "UP",
-    "target": "NS pull a dozen letters of support from",
-    "headline": "UP and NS pull a dozen letters of support from merger filings",
+    "publishedISO": "2026-12-18T18:59:43+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Takeover target Imperial should seek £52 a share or walk away, investor says",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -15,8 +15,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Trains Magazine",
-    "summary": "UP and NS pull a dozen letters of support from merger filings Trains Magazine",
+    "sourceName": "Reuters",
+    "summary": "Takeover target Imperial should seek £52 a share or walk away, investor says Reuters",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -33,7 +33,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM19GZFhqOFUyOXNqTHh5WDFLVXo0am1nSWprY3pjaGxIZzlIUndFUVluT2t6YU9reFljRW9iN09fQWpSUjBiNUJnWXdQRW9IZVhaWmJLTnNiZkN5elh1UUNVOVVVVk9Ia1dmR21IN0hUQmpZSGVVSG1kX1IyNDZ6ZUluQ1lSM1h3U19jSjV4VGh2YWpSWWYzY1hYcXZvbjlENmR6ZUNMMWQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVpVdXRjOWZQZnJjYjlfYktlQldvRkJUdVZkYm1NNmZDSlNPa0pPVm1ReTFDNEJUZEpSMzk2RktFNDVxSzFnSVE2TDdEX21FckkzcjN5M3Z6RVFTd2ZYSXluenFlaDM2SnRaT0RKWXRxaF83QVRkTU5Oc0NhczAySjdqdjZ5MXhNWHNuWFBTTEl2QTNfNmdPUFBqTXRvSXJTZGtyMWFsMXFsR1NWeDQwRUsxaU4?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -76,12 +76,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-97ffc7385486",
+    "id": "news-59a7be828f16",
     "date": "December 18, 2026",
-    "publishedISO": "2026-12-18T09:16:40+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines",
+    "publishedISO": "2026-12-18T16:34:43+00:00",
+    "acquirer": "UP",
+    "target": "NS pull a dozen letters of support from",
+    "headline": "UP and NS pull a dozen letters of support from merger filings",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -90,8 +90,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "NPR",
-    "summary": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines NPR",
+    "sourceName": "Trains Magazine",
+    "summary": "UP and NS pull a dozen letters of support from merger filings Trains Magazine",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -108,7 +108,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVkwd1NfdzRiRXFiYlhEc29ETmtwTmRrUEt2ZEp6bWRxSXdhbTFwd09wMms3bGZ5RUZJdXJBSHM1WFdJNmxhemEwaFRhX1dlQzFMR204NTRnSVplZE1jMHpEVTFidjU3VVA2bHJsa3o0SkRrMW9ycnQ1X1NUUWxQSDdoUXdZcnVqN1M3WUNBNUw4NEF1ZjRKcnRlRW9wYXVyWkFMM3hBVGtsYkZnSFZsX1Y3N19lV2VNeXBFd3k2dw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM19GZFhqOFUyOXNqTHh5WDFLVXo0am1nSWprY3pjaGxIZzlIUndFUVluT2t6YU9reFljRW9iN09fQWpSUjBiNUJnWXdQRW9IZVhaWmJLTnNiZkN5elh1UUNVOVVVVk9Ia1dmR21IN0hUQmpZSGVVSG1kX1IyNDZ6ZUluQ1lSM1h3U19jSjV4VGh2YWpSWWYzY1hYcXZvbjlENmR6ZUNMMWQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -226,12 +226,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-a8629e960590",
+    "id": "news-0651e12675f0",
     "date": "December 17, 2026",
-    "publishedISO": "2026-12-17T19:34:58+00:00",
+    "publishedISO": "2026-12-17T19:54:35+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Air Force Space Acquisition and Integration Leadership visits Vandenberg SFB",
+    "headline": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -240,8 +240,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Vandenberg Space Force Base (.mil)",
-    "summary": "Air Force Space Acquisition and Integration Leadership visits Vandenberg SFB Vandenberg Space Force Base (.mil)",
+    "sourceName": "Rocket Lab",
+    "summary": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations Rocket Lab",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -258,7 +258,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSHlVODFCR3FtUDV5aVZnX21ETGlaNnpNekw5ZDd3TUIwa2R0UUhIU0VRaTRPVWNYRlFKR2tzcE9EMVdBUEE5SEJTczJ3M3A1SEhtYVJjYUhHSGRickNKVXBvQXFCUi00Ql9rdnBNWVJmUmkyZHc1NXRNYkVOYk1lWC0tYU41d0tSdzFxNDhjZjVnOXlpOWZROWxLSzAtQ2dzMEptLTFFV3pJSkFobm10TXA2aU9tZGY1VnJIelBoc0sxcVR3Q3hQdHJxVUJrQThJX282aTF6REk4X0VqZ1FiSlJ6LWM1ZEU?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOakthSUVDZVR5QWxLVHJBU0xxUXhsUjJIbk1LWHhwMVY3T25WMkpvemF0WmFlNnZMTDhaSnIzckZSYnJqUkhVT2tUVHd6eDZJQUxXTHhOdmdkLW9MTmh0MlZ2c08tRHVZQW81dUdpS1hkRXVob3J6N19hdVRRN1pIbi1VQ2ljZUtrZjhaT3VpS0R6cl9YYW1hMHA5OE9GTjV0bkpEdWNnMnBockhvamZiaEtEbzBFX3F4MldOallmTkhCaDUzeURVU0ZUNHk4ZmtVTUR1ODE1dTVVOUdZbzJ4TF93eGJOVjBUYU00ZUhyRnoyVFFnOVlCUldubktpWVNw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -451,6 +451,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-b17782914226",
+    "date": "December 17, 2026",
+    "publishedISO": "2026-12-17T17:18:29+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Aramark’s Avendra International Acquires Spanish-Based Coperama",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Aramark",
+    "summary": "Aramark’s Avendra International Acquires Spanish-Based Coperama Aramark",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzEwVHBEQ0c0SVZLVUZNYUdPWktxUHVYNGI4c1lLMDdLUHJjVkwtOUlMYmpCMW9TWGJBaFBLcXZFZjVLc19UUkdIOF9YZGVCQzRvQ2FwYW00eDlXWVh2T0hIN0hnQms2djlIT2YzTDNfamFKYUNTVnFyNXoybHJQRHdldkNwNlMzTU90eGJwbjJKeVBqSlVBbWdYeWlHWERLWDZUWmxHWTJxMlJxbmoxMWxSY25jUQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 17, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-97af02304cfe",
     "date": "December 17, 2026",
     "publishedISO": "2026-12-17T08:16:00+00:00",
@@ -526,12 +601,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-7413627ef2cd",
+    "id": "news-86b697866940",
     "date": "December 17, 2026",
-    "publishedISO": "2026-12-17T07:55:00+00:00",
+    "publishedISO": "2026-12-17T01:19:00+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "'Save Giant Eagle': Consumer groups fight to block upcoming Kroger Giant Eagle merger",
+    "headline": "9 Seattle schools to close under updated merger plan",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -540,8 +615,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "News 5 Cleveland WEWS",
-    "summary": "'Save Giant Eagle': Consumer groups fight to block upcoming Kroger Giant Eagle merger News 5 Cleveland WEWS",
+    "sourceName": "KUOW",
+    "summary": "9 Seattle schools to close under updated merger plan KUOW",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -558,7 +633,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTWU3SGdMVHN6YW9XMkppN212R3o4UW9KYVE2Q1RqLWNiQU0wZmZBNjIwSHNRekpLNDl1NS0yeS1RbWpuTlY2ZjRDbEItTThPbEpGMUFMazNzR2FmcWdvRmRPb0czZnphOEtnSTlLUllnZmhZaURESGd6Nk9wVTNicDlldi14TVcxR29NMWNmZUp5VHNSVjRaRzJPcG9kTEd6RGhkQURwek8xcXdfamR3U2dYUDV3d2M0bWVJYTR0ZWg1a29zLWlwREJNOXVmVkJTRnJRTjFuVkY0TnIzLWU5TA?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUhUMWNWZDh6NjFfY2ZsV2dvcDEtdkJmQ2djZFlqWWxNQm16VnZRUUlNQ2RMQTVhcUR1UUdRN3RkZi1CZEM1RUlSRC1TaFRpTVZuc3R2Mm9yZElJOExkZGRBaFRlclJoUVRIeWtLTzRlSGRTSHc2dy1yb1JONzYxLVJOTVF0Y0lNTlVOSVdnUFBSYzVJU2dBT2R3?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -601,12 +676,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-86b697866940",
+    "id": "news-a3d297730c4d",
     "date": "December 17, 2026",
-    "publishedISO": "2026-12-17T01:19:00+00:00",
+    "publishedISO": "2026-12-17T00:39:57+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "9 Seattle schools to close under updated merger plan",
+    "headline": "Regulators approve schedule for review of UP-SP merger terms",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -615,8 +690,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "KUOW",
-    "summary": "9 Seattle schools to close under updated merger plan KUOW",
+    "sourceName": "Trains Magazine",
+    "summary": "Regulators approve schedule for review of UP-SP merger terms Trains Magazine",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -633,7 +708,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUhUMWNWZDh6NjFfY2ZsV2dvcDEtdkJmQ2djZFlqWWxNQm16VnZRUUlNQ2RMQTVhcUR1UUdRN3RkZi1CZEM1RUlSRC1TaFRpTVZuc3R2Mm9yZElJOExkZGRBaFRlclJoUVRIeWtLTzRlSGRTSHc2dy1yb1JONzYxLVJOTVF0Y0lNTlVOSVdnUFBSYzVJU2dBT2R3?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQndDS1NNLXpmR01NcHd0enJkRHlrM08xVjNIQUw5OWU3MVFoSXViVWZ3Qy0xaWV4bEVfdDJOdFhXWHFiMnJUQm0zWWQxdlQxdG9LR3FTb2NMcWpFeGFtamdBS3NtSHQzcFMyaGpuUTdORndzYWlNMTkwVTBoa2pUTGhtSHAxbWpBMTVCT3NwZFBGTUIwb2hXMmpDa0VDRGRy?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1159,81 +1234,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObWtMazJVUE9OWWY1UUpESGNxN2V3ZUVoVTFJVWNJVFlkaVpYbGhsc2N2ZElzbENDcWwyb0dYZkNIT2FjamkwUVhLdlNhR1R6UEg0YXNHd1c3blVjNWtfZXVZVG1xLUFGZmZiU0JIcU9PMDdmZUNpZzRJcWF5OUhySk1XWERuRjNLOUZ0aHRYLUpITFFz?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 15, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-304593ac6518",
-    "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T21:55:02+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Reuters",
-    "summary": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says Reuters",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
