@@ -151,12 +151,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-6f051869356a",
-    "date": "December 17, 2026",
-    "publishedISO": "2026-12-17T20:46:12+00:00",
+    "id": "news-97ffc7385486",
+    "date": "December 18, 2026",
+    "publishedISO": "2026-12-18T09:16:40+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "U.S. Space Force Portfolio Acquisition Executives for Missile Warning and Tracking (MWT) and Space Based Sensing and Targeting (SBST) Host Joint Space-Based Infrared Workshop – Space Development Agency",
+    "headline": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -165,8 +165,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Space Development Agency (SDA) (.mil)",
-    "summary": "U.S. Space Force Portfolio Acquisition Executives for Missile Warning and Tracking (MWT) and Space Based Sensing and Targeting (SBST) Host Joint Space-Based Infrared Workshop – Space Development Agency Space Development Agency (SDA) (.mil)",
+    "sourceName": "NPR",
+    "summary": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines NPR",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -183,12 +183,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOQnQzYnYtN2E4ejdONS1aNFhDWkdrODVXUFFPNEpMN1Q1eHNLRHR1bTVHWHFvWkxfM0xFR0o5eDkzbEcxN18xemk3MGdqc1RRYklxQUh3NjZXSk5kUXczT0RWbVNoUGVpMGQ1VC16bDlyQml1a2U2MjdDZjdpbE9tQ3pVS0tmNnYyVEJLRVdCSjczVGVja3N0N2wtYV9CQ3JVcUpRQVNRWU1PRUtleGxFVTFKY3NfU3hEaHR4dHJZeTNLYVR2MHdMTGx3c1ZlYjJRbWl3V2NmY2xnTHcyelRwUmF5YmMzNHBMMnRDci00cEk5MnFJbHR3ZklmVmhOd1dtLUdpUGpIWFVId0E5ZkRWOFRLVUNPWTJGbUE?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVkwd1NfdzRiRXFiYlhEc29ETmtwTmRrUEt2ZEp6bWRxSXdhbTFwd09wMms3bGZ5RUZJdXJBSHM1WFdJNmxhemEwaFRhX1dlQzFMR204NTRnSVplZE1jMHpEVTFidjU3VVA2bHJsa3o0SkRrMW9ycnQ1X1NUUWxQSDdoUXdZcnVqN1M3WUNBNUw4NEF1ZjRKcnRlRW9wYXVyWkFMM3hBVGtsYkZnSFZsX1Y3N19lV2VNeXBFd3k2dw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 17, 2026"
+        "date": "Dec 18, 2026"
       },
       {
         "stage": "Terms verified",
@@ -676,81 +676,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-a3d297730c4d",
-    "date": "December 17, 2026",
-    "publishedISO": "2026-12-17T00:39:57+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Regulators approve schedule for review of UP-SP merger terms",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Trains Magazine",
-    "summary": "Regulators approve schedule for review of UP-SP merger terms Trains Magazine",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQndDS1NNLXpmR01NcHd0enJkRHlrM08xVjNIQUw5OWU3MVFoSXViVWZ3Qy0xaWV4bEVfdDJOdFhXWHFiMnJUQm0zWWQxdlQxdG9LR3FTb2NMcWpFeGFtamdBS3NtSHQzcFMyaGpuUTdORndzYWlNMTkwVTBoa2pUTGhtSHAxbWpBMTVCT3NwZFBGTUIwb2hXMmpDa0VDRGRy?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 17, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-a7bebc2dc85c",
     "date": "December 16, 2026",
     "publishedISO": "2026-12-16T21:12:56+00:00",
@@ -1051,6 +976,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-3ea220afdc9c",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T15:08:00+00:00",
+    "acquirer": "Sysco Corporation Completes",
+    "target": "Jetro Restaurant Depot",
+    "headline": "Sysco Corporation Completes Acquisition of Jetro Restaurant Depot for $21.6 billion and 91.5 million shares of Sysco Holdings Common Stock",
+    "valueBillions": 21.6,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Nasdaq",
+    "summary": "Sysco Corporation Completes Acquisition of Jetro Restaurant Depot for $21.6 billion and 91.5 million shares of Sysco Holdings Common Stock Nasdaq",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNUNxQXVMaTlicVktVmZsQXNwMlRYYXVudlgyTlBkblhHLV93eWt0azFiMnpJelNXZ0pfWnNOTzdIWDVXb3JSWDlndlNZd0ZXQWtJZnhCREVKbmdnTm5BNnJmQlliNTdNNGIwdUIwQVNnVjYxeGU5cExlbkw3cUF3Z1VydE1JMUEzb0tvVmpUV2lxWDN0elB1NTBVMXFkNGJGNTk4QlhmbHF2QVJUc2hzMzF4WWkwMWVlbGsxejBPZw?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 16, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-1d66b66a9bc5",
     "date": "December 16, 2026",
     "publishedISO": "2026-12-16T14:31:12+00:00",
@@ -1126,12 +1126,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-d798325f2348",
-    "date": "December 16, 2026",
-    "publishedISO": "2026-12-16T08:00:00+00:00",
+    "id": "news-b4923a11b460",
+    "date": "December 15, 2026",
+    "publishedISO": "2026-12-15T22:16:25+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Stronger acquisition, better outcomes: How OALC’s transformation supports Veterans",
+    "headline": "Opinion – Vermont’s merger committees already have a roadmap",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1140,8 +1140,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "VA News (.gov)",
-    "summary": "Stronger acquisition, better outcomes: How OALC’s transformation supports Veterans VA News (.gov)",
+    "sourceName": "VTDigger",
+    "summary": "Opinion – Vermont’s merger committees already have a roadmap VTDigger",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1158,12 +1158,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FZEFLLVYwQnJNQmhtcXhmZF96dklwbXAtbldja0tnQm4taXl1TmlLX1NQR2p1RkhaaHViUWVJQjRsNngxdWdILTlDSVpGNmJOUm1tRGZFb3FSRGt3cnFXcldEMFFzV0xzVE9VMHV1aXhGYVAwcVFQY1RBdw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObWtMazJVUE9OWWY1UUpESGNxN2V3ZUVoVTFJVWNJVFlkaVpYbGhsc2N2ZElzbENDcWwyb0dYZkNIT2FjamkwUVhLdlNhR1R6UEg0YXNHd1c3blVjNWtfZXVZVG1xLUFGZmZiU0JIcU9PMDdmZUNpZzRJcWF5OUhySk1XWERuRjNLOUZ0aHRYLUpITFFz?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 16, 2026"
+        "date": "Dec 15, 2026"
       },
       {
         "stage": "Terms verified",
@@ -1201,12 +1201,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-b4923a11b460",
+    "id": "news-304593ac6518",
     "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T22:16:25+00:00",
+    "publishedISO": "2026-12-15T21:55:02+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Opinion – Vermont’s merger committees already have a roadmap",
+    "headline": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1215,8 +1215,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "VTDigger",
-    "summary": "Opinion – Vermont’s merger committees already have a roadmap VTDigger",
+    "sourceName": "Reuters",
+    "summary": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says Reuters",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1233,7 +1233,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObWtMazJVUE9OWWY1UUpESGNxN2V3ZUVoVTFJVWNJVFlkaVpYbGhsc2N2ZElzbENDcWwyb0dYZkNIT2FjamkwUVhLdlNhR1R6UEg0YXNHd1c3blVjNWtfZXVZVG1xLUFGZmZiU0JIcU9PMDdmZUNpZzRJcWF5OUhySk1XWERuRjNLOUZ0aHRYLUpITFFz?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1534,6 +1534,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN0IzdUVBLXpjcXZpTnlUQm1iSjhCZTJadkNNOEJnN2VVLWo3RjcwWkFJR1hNRl8zcjlOWTRPdHZ3NGZXb2VYYzRDRnI5UjBUOHM0d1lTcmtIaGtTbFA0VUdFN1N0cVJLVlZXMEdITEJuSmFKZXF6cmRSbjlaYjBFbjlFQjBTcDRfaVFSMTNOZnZKNXo1el9LLUR3?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 15, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-a82dc31d7f62",
+    "date": "December 15, 2026",
+    "publishedISO": "2026-12-15T08:57:40+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Kroger facing scrutiny over hiring practices, Giant Eagle merger plans",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Ohio Capital Journal",
+    "summary": "Kroger facing scrutiny over hiring practices, Giant Eagle merger plans Ohio Capital Journal",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0tMTVVQYmNPV0VjbjdQc2VIVlpKcXIxU292c2JIOFR3dG05Q3RKVVg5YUktWkFqckRhSjJTVXhYUnBMOVllNzRnbURObmI4X3RfTHZWeFd4cmMxQlFEalJQeW9idjFYeHp0SWN5VUZtUnpTYTE0N2FkSmJlalhCNUdjOEJLTVVlVGt1UW9WU1NJWk90b2QwOUNDSGU4eTlqVnhiU0ZHRVlZcGZBR1Vjc193?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -2139,81 +2214,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 14, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-bef161feb8e7",
-    "date": "December 12, 2026",
-    "publishedISO": "2026-12-12T15:00:00+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Why the SpaceX-Tesla merger fell apart",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "The Verge",
-    "summary": "Why the SpaceX-Tesla merger fell apart The Verge",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDZleGgtX3daTjR4NFdLME5pbWU2LVhZMmRsdXZ2c19Scm1qQWRUUnhHRzBmeld0SnJEUV9hd1N2X3BlZnZyRS1zb1V6a0thU0J5SjBubV96R3RLWWhEQUxKOVljWF9WVFBCMFozMEJFQkZYTnlicXQyb3ItSHVaQ0htaURnQQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 12, 2026"
       },
       {
         "stage": "Terms verified",
