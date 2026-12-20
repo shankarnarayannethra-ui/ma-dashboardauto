@@ -1126,12 +1126,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-b4923a11b460",
-    "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T22:16:25+00:00",
+    "id": "news-d798325f2348",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T08:00:00+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Opinion – Vermont’s merger committees already have a roadmap",
+    "headline": "Stronger acquisition, better outcomes: How OALC’s transformation supports Veterans",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1140,8 +1140,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "VTDigger",
-    "summary": "Opinion – Vermont’s merger committees already have a roadmap VTDigger",
+    "sourceName": "VA News (.gov)",
+    "summary": "Stronger acquisition, better outcomes: How OALC’s transformation supports Veterans VA News (.gov)",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1158,12 +1158,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObWtMazJVUE9OWWY1UUpESGNxN2V3ZUVoVTFJVWNJVFlkaVpYbGhsc2N2ZElzbENDcWwyb0dYZkNIT2FjamkwUVhLdlNhR1R6UEg0YXNHd1c3blVjNWtfZXVZVG1xLUFGZmZiU0JIcU9PMDdmZUNpZzRJcWF5OUhySk1XWERuRjNLOUZ0aHRYLUpITFFz?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FZEFLLVYwQnJNQmhtcXhmZF96dklwbXAtbldja0tnQm4taXl1TmlLX1NQR2p1RkhaaHViUWVJQjRsNngxdWdILTlDSVpGNmJOUm1tRGZFb3FSRGt3cnFXcldEMFFzV0xzVE9VMHV1aXhGYVAwcVFQY1RBdw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 15, 2026"
+        "date": "Dec 16, 2026"
       },
       {
         "stage": "Terms verified",
@@ -1201,12 +1201,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-304593ac6518",
+    "id": "news-b4923a11b460",
     "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T21:55:02+00:00",
+    "publishedISO": "2026-12-15T22:16:25+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+    "headline": "Opinion – Vermont’s merger committees already have a roadmap",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1215,8 +1215,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Reuters",
-    "summary": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says Reuters",
+    "sourceName": "VTDigger",
+    "summary": "Opinion – Vermont’s merger committees already have a roadmap VTDigger",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1233,7 +1233,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObWtMazJVUE9OWWY1UUpESGNxN2V3ZUVoVTFJVWNJVFlkaVpYbGhsc2N2ZElzbENDcWwyb0dYZkNIT2FjamkwUVhLdlNhR1R6UEg0YXNHd1c3blVjNWtfZXVZVG1xLUFGZmZiU0JIcU9PMDdmZUNpZzRJcWF5OUhySk1XWERuRjNLOUZ0aHRYLUpITFFz?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1351,12 +1351,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-31bf554bb554",
+    "id": "news-b3ca927444f4",
     "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T17:08:00+00:00",
+    "publishedISO": "2026-12-15T14:28:08+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats",
+    "headline": "TJC Acquires Majority Stake in OTR Solutions from Summit Partners",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1365,8 +1365,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "WSJ",
-    "summary": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats WSJ",
+    "sourceName": "Summit Partners",
+    "summary": "TJC Acquires Majority Stake in OTR Solutions from Summit Partners Summit Partners",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1383,7 +1383,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYk9kelBJNmFWS1hQbks0YVRrOHNvbUd0MFFIXzlSS2VnNnlEVHRfc3Z5ZERBNWp0UmluNG1EWVBxRi1YT29NOF92Q2xRV0tGcnEzaVlodk5ZZ0JiM2RrYmVGWllOUlhDYlVwd3VmeWpuakY3T2l3Z0Y3bVRNNTRjSFBsUDJkdVZOUFJLakZnazF0WTZ6VnZoOHVEUk9BY2E2SUE?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVVtVFhTcmZjQ2lzdVNTTmNhaFZsUzFIUVM3MkJPck9UVDVvSS00R1QyQzFlUjRTTUdfcTA0b081YUFhd05qTlljNDJiNjhkb3RFUU1ZWHVSUjYzWmUxRDYwUEF1MzRnUDV6Mk8tcV9FWEdLSWlJdm5RT08wUUdiRjRUWjBmVy1POWVZTTFzcHRvR3UxVDdxaHRMSUpObS1vMHhN?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1426,12 +1426,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-b3ca927444f4",
+    "id": "news-31bf554bb554",
     "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T14:28:08+00:00",
+    "publishedISO": "2026-12-15T14:01:06+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "TJC Acquires Majority Stake in OTR Solutions from Summit Partners",
+    "headline": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1440,8 +1440,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Summit Partners",
-    "summary": "TJC Acquires Majority Stake in OTR Solutions from Summit Partners Summit Partners",
+    "sourceName": "WSJ",
+    "summary": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats WSJ",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1458,7 +1458,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVVtVFhTcmZjQ2lzdVNTTmNhaFZsUzFIUVM3MkJPck9UVDVvSS00R1QyQzFlUjRTTUdfcTA0b081YUFhd05qTlljNDJiNjhkb3RFUU1ZWHVSUjYzWmUxRDYwUEF1MzRnUDV6Mk8tcV9FWEdLSWlJdm5RT08wUUdiRjRUWjBmVy1POWVZTTFzcHRvR3UxVDdxaHRMSUpObS1vMHhN?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYk9kelBJNmFWS1hQbks0YVRrOHNvbUd0MFFIXzlSS2VnNnlEVHRfc3Z5ZERBNWp0UmluNG1EWVBxRi1YT29NOF92Q2xRV0tGcnEzaVlodk5ZZ0JiM2RrYmVGWllOUlhDYlVwd3VmeWpuakY3T2l3Z0Y3bVRNNTRjSFBsUDJkdVZOUFJLakZnazF0WTZ6VnZoOHVEUk9BY2E2SUE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
