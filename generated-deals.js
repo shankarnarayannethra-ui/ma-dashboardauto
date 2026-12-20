@@ -1351,12 +1351,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-b3ca927444f4",
+    "id": "news-31bf554bb554",
     "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T14:28:08+00:00",
+    "publishedISO": "2026-12-15T17:08:00+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "TJC Acquires Majority Stake in OTR Solutions from Summit Partners",
+    "headline": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1365,8 +1365,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Summit Partners",
-    "summary": "TJC Acquires Majority Stake in OTR Solutions from Summit Partners Summit Partners",
+    "sourceName": "WSJ",
+    "summary": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats WSJ",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1383,7 +1383,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVVtVFhTcmZjQ2lzdVNTTmNhaFZsUzFIUVM3MkJPck9UVDVvSS00R1QyQzFlUjRTTUdfcTA0b081YUFhd05qTlljNDJiNjhkb3RFUU1ZWHVSUjYzWmUxRDYwUEF1MzRnUDV6Mk8tcV9FWEdLSWlJdm5RT08wUUdiRjRUWjBmVy1POWVZTTFzcHRvR3UxVDdxaHRMSUpObS1vMHhN?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYk9kelBJNmFWS1hQbks0YVRrOHNvbUd0MFFIXzlSS2VnNnlEVHRfc3Z5ZERBNWp0UmluNG1EWVBxRi1YT29NOF92Q2xRV0tGcnEzaVlodk5ZZ0JiM2RrYmVGWllOUlhDYlVwd3VmeWpuakY3T2l3Z0Y3bVRNNTRjSFBsUDJkdVZOUFJLakZnazF0WTZ6VnZoOHVEUk9BY2E2SUE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1426,12 +1426,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-31bf554bb554",
+    "id": "news-b3ca927444f4",
     "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T14:01:06+00:00",
+    "publishedISO": "2026-12-15T14:28:08+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats",
+    "headline": "TJC Acquires Majority Stake in OTR Solutions from Summit Partners",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1440,8 +1440,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "WSJ",
-    "summary": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats WSJ",
+    "sourceName": "Summit Partners",
+    "summary": "TJC Acquires Majority Stake in OTR Solutions from Summit Partners Summit Partners",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1458,7 +1458,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYk9kelBJNmFWS1hQbks0YVRrOHNvbUd0MFFIXzlSS2VnNnlEVHRfc3Z5ZERBNWp0UmluNG1EWVBxRi1YT29NOF92Q2xRV0tGcnEzaVlodk5ZZ0JiM2RrYmVGWllOUlhDYlVwd3VmeWpuakY3T2l3Z0Y3bVRNNTRjSFBsUDJkdVZOUFJLakZnazF0WTZ6VnZoOHVEUk9BY2E2SUE?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVVtVFhTcmZjQ2lzdVNTTmNhaFZsUzFIUVM3MkJPck9UVDVvSS00R1QyQzFlUjRTTUdfcTA0b081YUFhd05qTlljNDJiNjhkb3RFUU1ZWHVSUjYzWmUxRDYwUEF1MzRnUDV6Mk8tcV9FWEdLSWlJdm5RT08wUUdiRjRUWjBmVy1POWVZTTFzcHRvR3UxVDdxaHRMSUpObS1vMHhN?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
