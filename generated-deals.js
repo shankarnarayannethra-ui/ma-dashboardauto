@@ -1,12 +1,12 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
-    "id": "news-588cbf8973e1",
+    "id": "news-49ad1cf73470",
     "date": "December 21, 2026",
-    "publishedISO": "2026-12-21T13:27:04+00:00",
+    "publishedISO": "2026-12-21T17:05:37+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Imperial Brands considers sweetened $38 billion takeover bid",
+    "headline": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco",
     "valueBillions": 38.0,
     "sector": "M&A news",
     "countries": [
@@ -16,7 +16,7 @@ window.generatedDeals = [
     "crossBorder": false,
     "automated": true,
     "sourceName": "Reuters",
-    "summary": "Imperial Brands considers sweetened $38 billion takeover bid Reuters",
+    "summary": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco Reuters",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -226,12 +226,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-59a7be828f16",
-    "date": "December 20, 2026",
-    "publishedISO": "2026-12-20T12:42:47+00:00",
-    "acquirer": "UP",
-    "target": "NS pull a dozen letters of support from",
-    "headline": "UP and NS pull a dozen letters of support from merger filings",
+    "id": "news-e7ecb686b25f",
+    "date": "December 18, 2026",
+    "publishedISO": "2026-12-18T21:19:00+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Savanna, Taconic held merger talks as legacy office investments struggle",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -240,8 +240,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Trains Magazine",
-    "summary": "UP and NS pull a dozen letters of support from merger filings Trains Magazine",
+    "sourceName": "The Real Deal",
+    "summary": "Savanna, Taconic held merger talks as legacy office investments struggle The Real Deal",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -258,12 +258,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM19GZFhqOFUyOXNqTHh5WDFLVXo0am1nSWprY3pjaGxIZzlIUndFUVluT2t6YU9reFljRW9iN09fQWpSUjBiNUJnWXdQRW9IZVhaWmJLTnNiZkN5elh1UUNVOVVVVk9Ia1dmR21IN0hUQmpZSGVVSG1kX1IyNDZ6ZUluQ1lSM1h3U19jSjV4VGh2YWpSWWYzY1hYcXZvbjlENmR6ZUNMMWQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbjVTc0ItbFRnSnQ3S3Y0SHc3NmY4czV0TWdrNnZ6WEE3NlRBNEVPZEViOHA0MFlqM0RBRG5CeXp3WWQ1UU1JbUpFQ2V6ZHJCZWdIZzh6Tks4OHNROXltMHhub190VHFpRnBkREV6dWFRbDlMZWlhSlgwbmFrUl9qZktGOUY?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 20, 2026"
+        "date": "Dec 18, 2026"
       },
       {
         "stage": "Terms verified",
@@ -301,12 +301,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-33f945c7760d",
+    "id": "news-bf49dba6a2fc",
     "date": "December 18, 2026",
-    "publishedISO": "2026-12-18T20:05:42+00:00",
+    "publishedISO": "2026-12-18T20:41:35+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Democrats outline House rules changes ahead of chamber takeover",
+    "headline": "EU gives conditional clearance to Boston Scientific's takeover of Penumbra",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -315,8 +315,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Roll Call",
-    "summary": "Democrats outline House rules changes ahead of chamber takeover Roll Call",
+    "sourceName": "Reuters",
+    "summary": "EU gives conditional clearance to Boston Scientific's takeover of Penumbra Reuters",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -333,7 +333,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZE9ndGlRdUFUMXJwNWc2S0dFRm1DTDBndnRaWFp6cXlFOXlCbGl2aTFzVlJwUUY0Z0tOLVhUZXhYSWppRGpSRFJjVVRsSUkzNXdsOTdaRlBuV05XZ2ozQjUydWNiblJHa00zSEg5Z3BLSEcyMFBJTTRwZ0lieG1WY2QxOHJXbWdSR19tNlhhTThWNnd1SnFlNm5YdkVwN3hE?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNTg1ZlZWTGdhYVhMNWYwSXhSZU9VY1JvUDRza0N2MkhHVTBXcVBTdGpLbGRMbWJzN2lSUkFrX2VkWHNmZnJKdmY4R3JLOE1kMWZ2MmpjUTk3VnR3eXB1Wk9TUF9oeEoxZ20xWjlUSHJKc3dlTjJ6YjBYa0U3RDdMU0o5S295WXAwTXR4TUdiUHdQQnp6LTl6cHFHcEN1dmdxSHZMYmJNcDZYb2FPTVE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -484,6 +484,156 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVpVdXRjOWZQZnJjYjlfYktlQldvRkJUdVZkYm1NNmZDSlNPa0pPVm1ReTFDNEJUZEpSMzk2RktFNDVxSzFnSVE2TDdEX21FckkzcjN5M3Z6RVFTd2ZYSXluenFlaDM2SnRaT0RKWXRxaF83QVRkTU5Oc0NhczAySjdqdjZ5MXhNWHNuWFBTTEl2QTNfNmdPUFBqTXRvSXJTZGtyMWFsMXFsR1NWeDQwRUsxaU4?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 18, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-59a7be828f16",
+    "date": "December 18, 2026",
+    "publishedISO": "2026-12-18T16:34:43+00:00",
+    "acquirer": "UP",
+    "target": "NS pull a dozen letters of support from",
+    "headline": "UP and NS pull a dozen letters of support from merger filings",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Trains Magazine",
+    "summary": "UP and NS pull a dozen letters of support from merger filings Trains Magazine",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM19GZFhqOFUyOXNqTHh5WDFLVXo0am1nSWprY3pjaGxIZzlIUndFUVluT2t6YU9reFljRW9iN09fQWpSUjBiNUJnWXdQRW9IZVhaWmJLTnNiZkN5elh1UUNVOVVVVk9Ia1dmR21IN0hUQmpZSGVVSG1kX1IyNDZ6ZUluQ1lSM1h3U19jSjV4VGh2YWpSWWYzY1hYcXZvbjlENmR6ZUNMMWQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 18, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-76e62db1307e",
+    "date": "December 18, 2026",
+    "publishedISO": "2026-12-18T12:02:00+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "The Hacker News",
+    "summary": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft The Hacker News",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yclN6ckx0OXNQeTRCM2NxM0hOcThVLTBXWkhjYU1ZNHotQmdtVDYxNF9Qa2xJQ0NRUkNWYzByRnd1c1NZNjRUNkxFRXRUdmxJemxWSUluUElkc0lRSmxKMW1NMi1wMko0QVhrYjNOTFQ2T0NHaDFVajJJQmFmT1E?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -901,12 +1051,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-9eef89fabcbb",
+    "id": "news-7b99a160f961",
     "date": "December 17, 2026",
-    "publishedISO": "2026-12-17T17:08:04+00:00",
-    "acquirer": "Rocket Lab completes $8B",
-    "target": "Iridium",
-    "headline": "Rocket Lab completes $8B acquisition of Iridium",
+    "publishedISO": "2026-12-17T17:17:53+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Iridium Communications (IRDM) Completes Acquisition That Creates A Fully Integrated Satellite Company",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -915,8 +1065,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Virginia Business",
-    "summary": "Rocket Lab completes $8B acquisition of Iridium Virginia Business",
+    "sourceName": "Yahoo Finance",
+    "summary": "Iridium Communications (IRDM) Completes Acquisition That Creates A Fully Integrated Satellite Company Yahoo Finance",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -933,7 +1083,82 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WVXp0UngwNG9CbHpIal83c3dsbmNvTGphbTJxQWpSbkt6M3R2RXdmR051ZktuMVMzNjVPMTlCSDhwYnk3SVJUdUlqb05qTUhFRDJpS2ZEYVZQcm5ybWozN1YyTHY2c2VtYm1rZzNvcHpyQmo1STBYLXdJRFZRdw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUk9IMmRMVFo0SmE4R1VvX0ladi1YLUdkX2hDQ3B1Y2dkc0hQMXdJR0hBc1g5MEQ5NlJrYWJXY1pGdVJWbS1VQzByT1VQSWFoejlaXzVPamJMbkRMczI2QjVTMC1tZUZwb1hTN3dPamxLVXJibjk3bVJWRDBMcnNtWFFTUGxCODJzY0Q1a3ZzZTVlU2pqSXJOa0dSbUhpc1R6VlhReThaWldJeXJiRjNuX3pXbEU?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 17, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-ef37aea99e78",
+    "date": "December 17, 2026",
+    "publishedISO": "2026-12-17T09:07:31+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Studio Designer acquires Design Manager",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Business of Home",
+    "summary": "Studio Designer acquires Design Manager Business of Home",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdUo5Q3ZTTV9PbzhoNVc3NVZHejh4X0xpZVdNSUI1NXA5Y0RHajM3cko1SjVkeUplUHZKTWZMbkZ3NG9nc2M4ZmlBbWVLSjFQMW5WVDJ3SzlJbUVyU2F3Ql9laE9HU3JZTkpRRTBVd0Jib1BjMDBRN2xuU2Y2ZkhJUQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1089,6 +1314,81 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 17, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-5bee0c25b765",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T22:12:57+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Republican Executive Council approves Supreme Court nominations ahead of Democratic takeover",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "New Hampshire Bulletin",
+    "summary": "Republican Executive Council approves Supreme Court nominations ahead of Democratic takeover New Hampshire Bulletin",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb0F2b0NMNTZROFh1bTktNl85V19VWHoxaFhHS2FYN0ItbzNiVDR6Nlc5MU5WZ2xRUi1UX1lEa0tkLXFtNWdnQzJ1LVhIMmZvNTJuYm50OTFaMDZoT0pNcUoyZklCVS10aWUxQjBPaDJWUHR1dmVwTEdVR041dE5rcHFrQkpNTnB4bWJhZnFKY1o1NlBCbkdhaXVfd3pJN0lTaTAtNmNkM245OWJPRjhyQ0xEWmZ2dFB0RTl0VEM3WWhjRFlkWE9YY0Z2OG96NTVVTnhv?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 16, 2026"
       },
       {
         "stage": "Terms verified",
@@ -1309,6 +1609,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS2tlTHNZcnZFY0NWdDJpMGQ1OENSQ20ya1JPVWZYWEZfRTBiNG9sTFNqMmtFd0UwQ25veFBxQlU5eVpPZDBaNEIxMmpMZ1VIQ3kxWGIzWlNqQlQxMHRfdndMMllqRFAyQUIzYUtYMnAzYW1zYlRqbllIMk9VZms4cDB3NkhsWFRWbUpZQm5lWHVKaXlodk9LSXUwMDZVZ3VQMU1OYnlDdlgzRzg?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 16, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-e62287e0a5d8",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T17:17:07+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Gerresheimer confirms private equity takeover talks",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Packaging Dive",
+    "summary": "Gerresheimer confirms private equity takeover talks Packaging Dive",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTm9oeldNZXMwSzRCUEtsVk1paUZWakZ6Qm40T3ZqelZWSzh1OV93UndhcVh4clhGVjRtRnFVNmxPeUdSV0hiT2Q2cHlzNWthTzAxUmZMZ2VkVlBaXzUzMnBBek5fZ0NwaUVWbG41Snc4eERTckdfN24wa0tSdFJIV1JHNlV5NmV1RDg0aEpUTkpIUEVIU1hsaDdaUktfdw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1726,12 +2101,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-a82dc31d7f62",
+    "id": "news-0b431a68e16d",
     "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T08:57:40+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Kroger facing scrutiny over hiring practices, Giant Eagle merger plans",
+    "publishedISO": "2026-12-15T14:49:53+00:00",
+    "acquirer": "MDA SPACE COMPLETES",
+    "target": "COLLECTE LOCALISATION SAT",
+    "headline": "MDA SPACE COMPLETES ACQUISITION OF COLLECTE LOCALISATION SAT",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1740,8 +2115,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Ohio Capital Journal",
-    "summary": "Kroger facing scrutiny over hiring practices, Giant Eagle merger plans Ohio Capital Journal",
+    "sourceName": "MDA Space",
+    "summary": "MDA SPACE COMPLETES ACQUISITION OF COLLECTE LOCALISATION SAT MDA Space",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1758,7 +2133,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0tMTVVQYmNPV0VjbjdQc2VIVlpKcXIxU292c2JIOFR3dG05Q3RKVVg5YUktWkFqckRhSjJTVXhYUnBMOVllNzRnbURObmI4X3RfTHZWeFd4cmMxQlFEalJQeW9idjFYeHp0SWN5VUZtUnpTYTE0N2FkSmJlalhCNUdjOEJLTVVlVGt1UW9WU1NJWk90b2QwOUNDSGU4eTlqVnhiU0ZHRVlZcGZBR1Vjc193?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWhGN0todWZyMTFLUDZoZlJ4WFNYRDltUUx6T0liYlV5S2JYQ1h6UVNSWC1rZFFOZlhCUVc4UkVGLVQxcUQ5TGlDamJiODRRc2ZtNWg1SnM1WUhvTTBCd1p5ODRoak4xMGNYcEQ2VlNTTW5ocXRRZzdlZlZmR1pEUWlzY3BuRFJNeUVyWkpTbk9HSFhCSy1hWGlTaGU3dw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1839,381 +2214,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 15, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-1901a298e8cf",
-    "date": "December 14, 2026",
-    "publishedISO": "2026-12-14T23:06:22+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "CNBC",
-    "summary": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company CNBC",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX2JfN04xZjlJQ1hDZHVhVVNoZnhBc01ZcDF4Ukg0OUdadXhvMTVzMU5ZWGZsOVRsUk1pT3YzQzJvTERINDhrZzVGdy1ISWwyMDh3TnBIMVNJX0F5bTRHUVE0bm1iZ3h6Q1pVWkdTZzRQbFRfZnBRVXIxZWo3Y0tHWU1FbHd6OTJraGFHYk15WVfSAZYBQVVfeXFMUGdTVkxEYXFITGpYb3JnWGRLUWN0TWEwTnFVRGRkamg1Sl9QTVFjajFhekVvY2JoSWtOTGNlOXpaMy1PV1NFYkRHdFJuTmpldGRqMDJaUm5abi1nVGhxcy1INy0ycmZZSDdMSU1uOEVneThHVS1EenN6QmdKNXBZaWl2WEVlSGFqR0pRWG1vUUlFSGJMZHFB?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 14, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-64b60dbe6832",
-    "date": "December 14, 2026",
-    "publishedISO": "2026-12-14T22:08:05+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Reuters",
-    "summary": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say Reuters",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGVnME9kNW9FUTlNQnA5U2RVMkREc3RjZjJRd1RPcmlCNElBM2IzTFE0Wl9CUkg4ZjJVVVE0dktvRFNpbm9mWE1wR1pJM3ZGY2JfT29RbnU2eElmbHkyazZONWtjLVl0WmFHTlJUNXNuQzVOeFlnZE5UNEl2MURrd1NicGdrUl9SMXNERm41ZTF1Qm9LZ1htRTdJdFhkT094UHVsbXBUN2U1T0dIT2xtbE5scjgweXQ0UFE?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 14, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-975baecfe800",
-    "date": "December 14, 2026",
-    "publishedISO": "2026-12-14T18:48:48+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Trump Media shareholders approve fusion energy merger, sources say",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Reuters",
-    "summary": "Trump Media shareholders approve fusion energy merger, sources say Reuters",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdzemJPdVRaNDVlQUQ5T3JJTTkyWV8yLWtLMlRJUEx6ZE40RmlkalUyaV90WVdNRERNaEozbkVuNlVYcHBLa0lyODhqX1B6YW1EZjFHNlYtSDlwLS1RX3M0OWhKZU94ODZuZGxfekNOUUlTWEpXVnpmMG5jMGlzdkhfdmlSS2VSa0hIUlVVbzhhQUxRbF9hVW1Qb1MwTGR5bV9pOGs0cUVHcjd5eXRhUzFsUFBBWHRzTXc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 14, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-b2baf7c9aa5e",
-    "date": "December 14, 2026",
-    "publishedISO": "2026-12-14T17:52:19+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Trump Media group’s merger with nuclear fusion company approved",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Financial Times",
-    "summary": "Trump Media group’s merger with nuclear fusion company approved Financial Times",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUpwOVVydWxOSjRfeDI5RTlWckZzTTBldGZjXzVlUTBtX21jV3ZGYkFXOVJPcmVXRVhNWUZreTBOcWxPRVJCd2JTUXJKQ1FHMjF2eW1wMml6eS1MLUR1ckJyUk1CSjlzMnQ2R1NVMXJDU1R3cnVNZzRhV2FqZUQ5Mnh2TE8?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 14, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-99a47dc3fb4d",
-    "date": "December 14, 2026",
-    "publishedISO": "2026-12-14T17:35:33+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "The New York Times",
-    "summary": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company The New York Times",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 14, 2026"
       },
       {
         "stage": "Terms verified",
