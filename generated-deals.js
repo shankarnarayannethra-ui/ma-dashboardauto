@@ -1,81 +1,6 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
-    "id": "news-12583b5f7460",
-    "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T20:37:52+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Erin Carper appointed as first-ever Space Force Portfolio Acquisition Executive for SATCOM and PNT",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Space Force — Space Systems Command (.mil)",
-    "summary": "Erin Carper appointed as first-ever Space Force Portfolio Acquisition Executive for SATCOM and PNT Space Force — Space Systems Command (.mil)",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbE1qVUw0NElDcmJMNDlvbkY1RFN6Z2t0b3ZUYmdfdENmczFGdW1ub2NiSFBCeEtZNEh4RnBkZnBHeEwyS3M5T0xSeEM5ekFUblpRZXJNTGRqQ0xSRHNfbXZCRERUdmxLMThJRk5OOUV0V3ZMY1VaX1F1aTJQdmwwY01qTkswNFBVaWlVRzF0cXVNWlhZM2xRXzdXNUNBUWI4QzBXNUlvV0NEZWtCRWNsY1ZyMnQxRE9kOHI1V1Voa0VaanJEbjJvTVJILWVtOEFq?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 22, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-93abe526a4fe",
     "date": "December 22, 2026",
     "publishedISO": "2026-12-22T19:47:59+00:00",
@@ -226,6 +151,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-8a54252f5856",
+    "date": "December 22, 2026",
+    "publishedISO": "2026-12-22T19:25:04+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Erin Carper appointed as first-ever Space Force Portfolio Acquisition Executive for SATCOM and PNT",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Space Force — Space Systems Command (.mil)",
+    "summary": "Erin Carper appointed as first-ever Space Force Portfolio Acquisition Executive for SATCOM and PNT Space Force — Space Systems Command (.mil)",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTHpuazFJd1NzNzZFTllqSER3MWJqUVh4OHdteFJJZGY3RXgyUW1aUTVDWThndENQOTVGdU5VVWFObElxejE4aXIyNEM0TTlUOXhZYmphek11Wkk2dTh4RHV5eHk4dHJLb3hBZ1oyLUJzYng2MVJxVVdtd3VMdDBBNzFzRm42U1RwRGVaaHhWYk13eGYwMk9jRDNsUW5DR1ZybVRzcE9PNHc4NVlacUlFa2ljbE0tc3d5Q084dUNHUUw2S1JtaDZNWF9DXzRUdUZyeko4c2dWTy1LWUE1UGptTF9kSWdHUQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 22, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-e99434163ec9",
     "date": "December 22, 2026",
     "publishedISO": "2026-12-22T18:00:00+00:00",
@@ -259,6 +259,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2RrZnZldVJ1YUxUS3VaSkMtSk95NmltZmozR0o3cTNlWWwyLV9Ocm9ielpRRTM1bkQ0WEhIdFJuUlBHRzc5bDRiMHRaMmFPZERYRTFxLVlfZFZKTXBJQkV1aXA0V1RpYU5DNHVyVzRMdW9vUUY0N2Y5RWpkSG81bnZ1RDBlWUFYdkloU1pKcXJ3Nzg3U0dGM2xYc013amlJ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 22, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-c230c1489964",
+    "date": "December 22, 2026",
+    "publishedISO": "2026-12-22T17:31:00+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "The Hacker News",
+    "summary": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA The Hacker News",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUHE1WWE5a0Y1a1FtQzdsUUdHV1NBZ3plbThDZzFVdnJCemtERk11YnpnVXQ4T1Q1NGVKaDNIRWtyTnROdGF4UkNFUGdUMHFUUlp1UHR2ZFNHbm9oZGVHRldDQms1RlEtR1Z0czdpV2tCbkVRbF9WY3JGZHdBQ3dvSXF5VQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -453,7 +528,7 @@ window.generatedDeals = [
   {
     "id": "news-49ad1cf73470",
     "date": "December 21, 2026",
-    "publishedISO": "2026-12-21T17:05:37+00:00",
+    "publishedISO": "2026-12-21T16:14:18+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
     "headline": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco",
@@ -2134,81 +2209,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1N3OEEzTndUQ3VSS1pDTFhkdFIyY3kyRjB3RmEwU1UwV3M4M2Z1cXJFRDRuWFRqLWo0OE9Ub1FZQ0N1R2ZENVJwOGxua1JHMjhTcmYyTm9sY1FCMGpvM0lON1lQX1Q3ZGRFWU1nX2d5RnJPWldQRDFSYXRsdDJHZGEyS1R2aWllWG5OSWloYVVKSE10WlhzOWpfYzcyRWh3UlR4cldvU25kMjZCYVJ5d0ZrZWhzUG9udk1vaQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 16, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-5dd63c3a41b2",
-    "date": "December 16, 2026",
-    "publishedISO": "2026-12-16T11:02:34+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "An acquisition is an attack surface you paid for",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "CyberScoop",
-    "summary": "An acquisition is an attack surface you paid for CyberScoop",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXhOSE5RMFNqd3RhejcyTktDaWNUTC05WmhSUEVTbGV6TTFOTUNpQWdmSDVmcXZfcXV6UVlMNFJEUjNtX3hkQUd0WnV6QW1ydmIyTHJLQThaRWVSZ3hWUVpBN2hkbFVKeENpQWNnX2t3T3FtakJNZjVVcER6emFkdkNJZ19aNFBMU2laZkhRSVFMRGNoUG9aTmsybw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
