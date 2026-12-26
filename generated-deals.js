@@ -376,6 +376,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-f483813ed09b",
+    "date": "December 24, 2026",
+    "publishedISO": "2026-12-24T03:08:00+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Fears for Aussie auto market in $403 million Chinese takeover deal",
+    "valueBillions": 0.403,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Yahoo Finance Australia",
+    "summary": "Fears for Aussie auto market in $403 million Chinese takeover deal Yahoo Finance Australia",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOR2s1MUt4YzBaRVRfXzRUVkZ0UXNOcGZhOVUwVlhYWUt1ZUwwQ2xJb1c2VlJqQmJueG9XamtVSDhzLWhxbXlfckNjU2F4dUFSVEJ5dEpyYzZzY2F6RVZlQzBJZmRqcktrVllUOG1GSVFWYmxseWNqZkotbGpTN0VISXowVHp5czNyTHJaMHYtNk9lYTljZWdOcllMLVVYd2pRU1dKQ29TYjl5VkRrNnJhQXM4X2NQcnNDSENzb0YzTXNKVG5fdnNaemk0TzBXOWhrZFNEMmV2SHRHODdu?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 24, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-55f88b1f003f",
     "date": "December 24, 2026",
     "publishedISO": "2026-12-24T02:04:13+00:00",
@@ -526,12 +601,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-36adb3f93d17",
+    "id": "news-5c011a840322",
     "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T21:05:18+00:00",
+    "publishedISO": "2026-12-23T19:25:20+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Chicago Fire FC Acquires Defender Noah Allen on a Permanent Transfer from Inter Miami CF",
+    "headline": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -540,8 +615,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Chicago Fire",
-    "summary": "Chicago Fire FC Acquires Defender Noah Allen on a Permanent Transfer from Inter Miami CF Chicago Fire",
+    "sourceName": "Forrester",
+    "summary": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning Forrester",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -558,7 +633,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3VGVGZCNlhnaUFiUmVsdmpYOWxvVVJXb21zY2tPWTdTUWc3UE8zLVZtMmxVUkF6WmVkR0xqQThCeEtPVWlRT1g3Z1p3M0NxRVdnU3l0NzdkbUtZQURVeGtJTUlVczBQS1dndUNEZ2w3MThDWTd6bGFQUnZjcjV5aTVPQmJHS2Q3NjlmZE1meVRpQ2VPd3pRMG4zR2RJakMyUmY4NjRQX1Q1WElwalo3X0g2OGVZWl8tQ2JfaFZmOVk?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFo1dWh1QjFvVlRNaUVCa2JXUGhMRWc4Qkd1bmdVZGlCYnZ3T1dFOVlWTXZ6Vkd0Z2VSRGc0UW52bnF3NFpEbVVXejlOWDYwNmY5Q01XRjRIQnN2VkpaNE02aHp4LTRvbm9veXNXTHQyUWc0MDZWMVlhZFpRdVJnOWs0ekd1VG94OThFdE5HZzRSNERXcVRNbFo5XzB5dXZD?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -634,6 +709,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ29TVGdBejZFaDJQc2JSLTRaM0tTQjBMREpXT0ZlV1NwYUxLZWVtdzEwa2wwMjhNT0JZUGJOaWNUbU5vV1V2eUVhc1VTSEtaeFNlTldwS1Z1YVBHNDAzaUVHbWtLZ2t5R1UwM01hbl9RRjNTTzFKZUs0ejdCbHdicW5GY1hySmRMeGlyMDlnQ0w4RlVnOHJyaEg3ZWVXem90NHMzMW1yendRX0JJTHdnMXh0WXdINzcwQWxlNTFVZTRWclczNDVMaw?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 23, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-56a5a70dc45f",
+    "date": "December 23, 2026",
+    "publishedISO": "2026-12-23T18:10:55+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Union Pacific fumbles latest STB directives for Norfolk Southern merger",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Supply Chain Dive",
+    "summary": "Union Pacific fumbles latest STB directives for Norfolk Southern merger Supply Chain Dive",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0ZzZjVfTmpEUlhfTWVDNkFDWFhqdXdVT3ZXUnFHVEotbmNwV3ZjdTY0U083ZFN0YTZSS3Z4NkYyaXB4SElKVDhKaUlDRE4xOEFsMGgzYllra3dDYXFxQmF3ZVVkdDE1ZjNuTEdRNjRDckdraDN3MFZuLWxWRTFTdFFjcUhVc0V2RVdqTVhCajVnZXhzWmp1SjQ1OU5aNmlBUVBsc1IyYlJraVAtRy1MSDRrTWpPNkE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1201,81 +1351,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-0651e12675f0",
-    "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T07:14:13+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Rocket Lab",
-    "summary": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations Rocket Lab",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOakthSUVDZVR5QWxLVHJBU0xxUXhsUjJIbk1LWHhwMVY3T25WMkpvemF0WmFlNnZMTDhaSnIzckZSYnJqUkhVT2tUVHd6eDZJQUxXTHhOdmdkLW9MTmh0MlZ2c08tRHVZQW81dUdpS1hkRXVob3J6N19hdVRRN1pIbi1VQ2ljZUtrZjhaT3VpS0R6cl9YYW1hMHA5OE9GTjV0bkpEdWNnMnBockhvamZiaEtEbzBFX3F4MldOallmTkhCaDUzeURVU0ZUNHk4ZmtVTUR1ODE1dTVVOUdZbzJ4TF93eGJOVjBUYU00ZUhyRnoyVFFnOVlCUldubktpWVNw?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 23, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-c2002a3e4fe6",
     "date": "December 23, 2026",
     "publishedISO": "2026-12-23T06:53:14+00:00",
@@ -1609,81 +1684,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2RrZnZldVJ1YUxUS3VaSkMtSk95NmltZmozR0o3cTNlWWwyLV9Ocm9ielpRRTM1bkQ0WEhIdFJuUlBHRzc5bDRiMHRaMmFPZERYRTFxLVlfZFZKTXBJQkV1aXA0V1RpYU5DNHVyVzRMdW9vUUY0N2Y5RWpkSG81bnZ1RDBlWUFYdkloU1pKcXJ3Nzg3U0dGM2xYc013amlJ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 22, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-c230c1489964",
-    "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T17:31:00+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "The Hacker News",
-    "summary": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA The Hacker News",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUHE1WWE5a0Y1a1FtQzdsUUdHV1NBZ3plbThDZzFVdnJCemtERk11YnpnVXQ4T1Q1NGVKaDNIRWtyTnROdGF4UkNFUGdUMHFUUlp1UHR2ZFNHbm9oZGVHRldDQms1RlEtR1Z0czdpV2tCbkVRbF9WY3JGZHdBQ3dvSXF5VQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
