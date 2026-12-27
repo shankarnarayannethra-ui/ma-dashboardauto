@@ -676,81 +676,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-5c011a840322",
-    "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T19:25:20+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Forrester",
-    "summary": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning Forrester",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFo1dWh1QjFvVlRNaUVCa2JXUGhMRWc4Qkd1bmdVZGlCYnZ3T1dFOVlWTXZ6Vkd0Z2VSRGc0UW52bnF3NFpEbVVXejlOWDYwNmY5Q01XRjRIQnN2VkpaNE02aHp4LTRvbm9veXNXTHQyUWc0MDZWMVlhZFpRdVJnOWs0ekd1VG94OThFdE5HZzRSNERXcVRNbFo5XzB5dXZD?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 23, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-39d62f6fa19f",
     "date": "December 23, 2026",
     "publishedISO": "2026-12-23T18:56:09+00:00",
@@ -1384,6 +1309,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OUzkwdGltMWd3YnhibEsyN19uRzRTYk83UHp3ai1FTWRVYVhtQmZoZVp6MkN5ajVRZnY4Y2JqWWhlNmdlZjdOOV9GOVAzYU5tbU1yeTktRWVJSHhNb0NxSVZmWUdqWEk?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 23, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-c2002a3e4fe6",
+    "date": "December 23, 2026",
+    "publishedISO": "2026-12-23T06:53:14+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Bancorp of Rantoul Completes Merger with Peoples Bancorp",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Hinshaw & Culbertson LLP",
+    "summary": "Bancorp of Rantoul Completes Merger with Peoples Bancorp Hinshaw & Culbertson LLP",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFFmUjJxMUtwMlpkM0pfWDlWQTROTTJXUU1DaThyTGtuOU54d1MtYndJWlppQ0hwNkhoU25tVmhNQ0xjbzVOQXJkTENsMk81QXU2eDU4d2c3VlNhY05MaFBZMkJpdEZvbjBoQ0ZQa2thckxZZlpiVG4xaFFudzRqMmx6QTMtUU1kN1VTdU1NSkF5b1Y1TktBSWZuVzRRQVUwRjBoSzlzZENnV2YzUXc?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
