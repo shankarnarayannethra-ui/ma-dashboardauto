@@ -301,6 +301,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-97329190ab97",
+    "date": "December 24, 2026",
+    "publishedISO": "2026-12-24T13:30:27+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Imperial Brands: Final Takeover Bid Leaves Deal in the Balance",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Morningstar",
+    "summary": "Imperial Brands: Final Takeover Bid Leaves Deal in the Balance Morningstar",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZllMYUhmMmVLb3J2aW9ibk9tOTUxclJBY2E4dVZSNE45bE5XMGpGOHZ6a1UzUGVyejJlVFZGeW5mV052YXpzLUx0ODExTnMzS0YwZ0VlLW5Hb05LWUVmZlZVbV9pVG8zZEY2Y2pMc2t5WU1MdVVfLVNSMzlqc2VxQ0VlTjV1Y2VFaG93OWVlMFdHWHJSbTFvZUtkRGdnUTg?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 24, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-d6c563a7a963",
     "date": "December 24, 2026",
     "publishedISO": "2026-12-24T11:05:00+00:00",
@@ -1351,81 +1426,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-c2002a3e4fe6",
-    "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T06:53:14+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Bancorp of Rantoul Completes Merger with Peoples Bancorp",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Hinshaw & Culbertson LLP",
-    "summary": "Bancorp of Rantoul Completes Merger with Peoples Bancorp Hinshaw & Culbertson LLP",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFFmUjJxMUtwMlpkM0pfWDlWQTROTTJXUU1DaThyTGtuOU54d1MtYndJWlppQ0hwNkhoU25tVmhNQ0xjbzVOQXJkTENsMk81QXU2eDU4d2c3VlNhY05MaFBZMkJpdEZvbjBoQ0ZQa2thckxZZlpiVG4xaFFudzRqMmx6QTMtUU1kN1VTdU1NSkF5b1Y1TktBSWZuVzRRQVUwRjBoSzlzZENnV2YzUXc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 23, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-987aa8f9132b",
     "date": "December 22, 2026",
     "publishedISO": "2026-12-22T23:34:06+00:00",
@@ -1726,12 +1726,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-93abe526a4fe",
+    "id": "news-75bd43f16de4",
     "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T16:37:48+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing",
+    "publishedISO": "2026-12-22T17:30:00+00:00",
+    "acquirer": "VINCI completes the",
+    "target": "nine highway concessions in India",
+    "headline": "VINCI completes the acquisition of nine highway concessions in India",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1740,8 +1740,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Reuters",
-    "summary": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing Reuters",
+    "sourceName": "Vinci",
+    "summary": "VINCI completes the acquisition of nine highway concessions in India Vinci",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1758,7 +1758,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDMyX200ZDdkWE9HYjVPb1Etd3Fhb0p1WlF0cmJJeUNURzdNb1ZNUEpucDNiakhZZExQZUFQajhIempBdUktUTRuODVxeEoyc2pjRHJ6QTZlcHkyRjNpamZQb3VIZHhzZ0VpSjBxZHdlNFFWaUdIWWZ1cjNNM3phTTcxdXJOcnRYNFZvRnNZOHMxd3BWQzhsYU1PUjdMUlFkbTRVcnl6ZFJCODZNZjhxc3lWZFhUQS1kQXlrMmVXNTZTOGpGeld1aEZnRQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeWZiY2YyY2tQeTJyZzgwbkswSjFyS01PNFcwcWNjejdHOHJyWDBZM2FLS1RhZVZycHJQcTRKZmpfTGN1VjZWYmhlSml0M0s4UU1FcHlqdHJBN0o1dVVMeUJ5RzVlQXR5U2pycHFidEN1YUNKVDdVWElzU3huOFoyalZvWF9Ib2VzVGtKaWRrSTRPT0NtZnpteU4wWm9MRlNyVGtOdFpmXzBfTDA?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1801,12 +1801,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-8fa186feb85b",
+    "id": "news-93abe526a4fe",
     "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T16:21:32+00:00",
-    "acquirer": "Fortra Announces",
-    "target": "Shinobi Security",
-    "headline": "Fortra Announces Acquisition of Shinobi Security",
+    "publishedISO": "2026-12-22T16:37:48+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1815,8 +1815,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Fortra",
-    "summary": "Fortra Announces Acquisition of Shinobi Security Fortra",
+    "sourceName": "Reuters",
+    "summary": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing Reuters",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1833,7 +1833,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGxZQy1xLXpKcFRCMlFyTmNiMFB2NFRlbkhid1lpYVVSeE9jZlBNai0ycV9ORTNJUTVDUVI3R2FRUFhQeXliY05QYk5BbHpLanI5M2F6QWkxT1E1ZE03MDBUd0E4RE02Ym5ONmdvR0tBTkVTRlVyOGdUQ0tlcENranFtcTA0Y2pRazlua0hoUQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDMyX200ZDdkWE9HYjVPb1Etd3Fhb0p1WlF0cmJJeUNURzdNb1ZNUEpucDNiakhZZExQZUFQajhIempBdUktUTRuODVxeEoyc2pjRHJ6QTZlcHkyRjNpamZQb3VIZHhzZ0VpSjBxZHdlNFFWaUdIWWZ1cjNNM3phTTcxdXJOcnRYNFZvRnNZOHMxd3BWQzhsYU1PUjdMUlFkbTRVcnl6ZFJCODZNZjhxc3lWZFhUQS1kQXlrMmVXNTZTOGpGeld1aEZnRQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -2101,13 +2101,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-af41dc974660",
+    "id": "news-19e53f959551",
     "date": "December 21, 2026",
-    "publishedISO": "2026-12-21T01:31:59+00:00",
+    "publishedISO": "2026-12-21T01:00:00+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Another teen takeover at Discovery Green raises concerns in Houston",
-    "valueBillions": null,
+    "headline": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
+    "valueBillions": 4.0,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -2115,8 +2115,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "FOX 26 Houston",
-    "summary": "Another teen takeover at Discovery Green raises concerns in Houston FOX 26 Houston",
+    "sourceName": "WSJ",
+    "summary": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers WSJ",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -2133,7 +2133,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeFVTc3R4OGpvS19FcHNPQTVFaVkyWjZybGl5VVB2d2pVdjhKZDhxTDBzZThseVlmNjBCR2hWaEtvTjlWLXdBd2tQNE5iMDhxVmNGX25GUVpnOXh0eUxYSC1zdE5RS2dnQWNxcjQ5RnJ3am1BbVZQMFFPUVFmYnJXdVNnLVlnaVNSc2pJRFNobkVhQ2pNUzVGTUxlQdIBoAFBVV95cUxPMzI1dmx6ZUt1T3NNemJRYnNBd19Gb09FTHlnMDBhVEVlTWxaczVCRWpibFJxUXBIbndKVy04dlBPVnlJYWlXRkJEUTEyaDRLRlBMTnU2UzU5SlBEeWhKQ1lTUlBOeHl0NXJVQlBhdjFEcENyWFBuekdfX21XemFFZm03bTcxM0h2REpNdkhIUko3clVQcmFfang1ajkzdi16?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3NXRDE4T29zZ0s5SjVDWVo1OE9wVml1Ty0zMllTTnhSSEItZ3AxU2FFNFBHc1JCVW1HMFRkZTVTaU5pZG1MbGp6NkRwUnY3TkZEZFRLaGRQWnFKNFE0Z2FkQnotVmRBb3ZzU09XX3Z3WUZsTlhMTUdUUTJ6emZkQnpRaHpWN19qNkpvcGRXcjh0UVgtNlVXMUk1SVhtaGFRM2hTb2lGQXdmMkYxbHFRc1lHRlN4bXJF?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -2176,13 +2176,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-19e53f959551",
-    "date": "December 21, 2026",
-    "publishedISO": "2026-12-21T01:00:00+00:00",
+    "id": "news-ec685aea9eba",
+    "date": "December 20, 2026",
+    "publishedISO": "2026-12-20T17:51:17+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
-    "valueBillions": 4.0,
+    "headline": "300+ minors attend teen takeover in Discovery Green; 1 arrested",
+    "valueBillions": null,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -2190,8 +2190,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "WSJ",
-    "summary": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers WSJ",
+    "sourceName": "FOX 26 Houston",
+    "summary": "300+ minors attend teen takeover in Discovery Green; 1 arrested FOX 26 Houston",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -2208,12 +2208,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3NXRDE4T29zZ0s5SjVDWVo1OE9wVml1Ty0zMllTTnhSSEItZ3AxU2FFNFBHc1JCVW1HMFRkZTVTaU5pZG1MbGp6NkRwUnY3TkZEZFRLaGRQWnFKNFE0Z2FkQnotVmRBb3ZzU09XX3Z3WUZsTlhMTUdUUTJ6emZkQnpRaHpWN19qNkpvcGRXcjh0UVgtNlVXMUk1SVhtaGFRM2hTb2lGQXdmMkYxbHFRc1lHRlN4bXJF?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTVZDSXZMWVlGR2FfbzFRS2ZabVE0UmszM3E1MDNqTnkyYlFKTlMwSTR4ZnBRckl1TDJhV1ExQWJRNm1oOU1kblgtay1PQlZnUjZJQldVNjJZT0pTYnlKcUhvU0Zia2VnbkNIQjl5UW1ad2hCUFVsRHZDbGtvZkpHV2RkUUxMZEdIYk5wU2p30gGTAUFVX3lxTFB2Nms4VGlfSU1YV2h3M0JNZG1xS2V4YThoT2RkcWtvUzExNjRBMHB6TXhCT244LTJMRlFHblBpN096azJOaGhxbm13X3RJRDlOd25BVVpSSHNtcTVRa0FTMUZ6VmY4aUhNRmR5dzhyVDl2dGI3RmhLOHQ0VEZnOFRJMk9RQTVXbTJPc3Y0NS0tZzJaUQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 21, 2026"
+        "date": "Dec 20, 2026"
       },
       {
         "stage": "Terms verified",
