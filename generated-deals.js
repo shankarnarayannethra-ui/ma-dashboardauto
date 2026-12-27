@@ -151,6 +151,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-8d5f165b343c",
+    "date": "December 24, 2026",
+    "publishedISO": "2026-12-24T23:51:51+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Germany Changes Merger Filing Thresholds",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Sullivan & Cromwell LLP",
+    "summary": "Germany Changes Merger Filing Thresholds Sullivan & Cromwell LLP",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU09rcnpOdEpsTElHVUJTQ1JIaEdqYmRtNnVQLUpwUkZwUXZiZ2ZDR3NKWi10TTd4Y1JZSllFbi1HSkpnOTlGT0t2MjVCUlRnVXBma3FGUlYtdDJkYXFuT0Q1ZmMzOWZhU3RVZ2Yta2xCVU5MTGtDTEhuelh3Tk91ZlM3NTVRYVhqV0cyc2VTSVhUNHpZbFRUaQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 24, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-0a40bfce26b7",
     "date": "December 24, 2026",
     "publishedISO": "2026-12-24T15:28:06+00:00",
@@ -1351,81 +1426,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-c2002a3e4fe6",
-    "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T06:53:14+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Bancorp of Rantoul Completes Merger with Peoples Bancorp",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Hinshaw & Culbertson LLP",
-    "summary": "Bancorp of Rantoul Completes Merger with Peoples Bancorp Hinshaw & Culbertson LLP",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFFmUjJxMUtwMlpkM0pfWDlWQTROTTJXUU1DaThyTGtuOU54d1MtYndJWlppQ0hwNkhoU25tVmhNQ0xjbzVOQXJkTENsMk81QXU2eDU4d2c3VlNhY05MaFBZMkJpdEZvbjBoQ0ZQa2thckxZZlpiVG4xaFFudzRqMmx6QTMtUU1kN1VTdU1NSkF5b1Y1TktBSWZuVzRRQVUwRjBoSzlzZENnV2YzUXc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 23, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-987aa8f9132b",
     "date": "December 22, 2026",
     "publishedISO": "2026-12-22T23:34:06+00:00",
@@ -2101,13 +2101,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-19e53f959551",
+    "id": "news-af41dc974660",
     "date": "December 21, 2026",
-    "publishedISO": "2026-12-21T01:00:00+00:00",
+    "publishedISO": "2026-12-21T01:31:59+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
-    "valueBillions": 4.0,
+    "headline": "Another teen takeover at Discovery Green raises concerns in Houston",
+    "valueBillions": null,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -2115,8 +2115,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "WSJ",
-    "summary": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers WSJ",
+    "sourceName": "FOX 26 Houston",
+    "summary": "Another teen takeover at Discovery Green raises concerns in Houston FOX 26 Houston",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -2133,7 +2133,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3NXRDE4T29zZ0s5SjVDWVo1OE9wVml1Ty0zMllTTnhSSEItZ3AxU2FFNFBHc1JCVW1HMFRkZTVTaU5pZG1MbGp6NkRwUnY3TkZEZFRLaGRQWnFKNFE0Z2FkQnotVmRBb3ZzU09XX3Z3WUZsTlhMTUdUUTJ6emZkQnpRaHpWN19qNkpvcGRXcjh0UVgtNlVXMUk1SVhtaGFRM2hTb2lGQXdmMkYxbHFRc1lHRlN4bXJF?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeFVTc3R4OGpvS19FcHNPQTVFaVkyWjZybGl5VVB2d2pVdjhKZDhxTDBzZThseVlmNjBCR2hWaEtvTjlWLXdBd2tQNE5iMDhxVmNGX25GUVpnOXh0eUxYSC1zdE5RS2dnQWNxcjQ5RnJ3am1BbVZQMFFPUVFmYnJXdVNnLVlnaVNSc2pJRFNobkVhQ2pNUzVGTUxlQdIBoAFBVV95cUxPMzI1dmx6ZUt1T3NNemJRYnNBd19Gb09FTHlnMDBhVEVlTWxaczVCRWpibFJxUXBIbndKVy04dlBPVnlJYWlXRkJEUTEyaDRLRlBMTnU2UzU5SlBEeWhKQ1lTUlBOeHl0NXJVQlBhdjFEcENyWFBuekdfX21XemFFZm03bTcxM0h2REpNdkhIUko3clVQcmFfang1ajkzdi16?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -2176,13 +2176,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-ec685aea9eba",
-    "date": "December 20, 2026",
-    "publishedISO": "2026-12-20T17:51:17+00:00",
+    "id": "news-19e53f959551",
+    "date": "December 21, 2026",
+    "publishedISO": "2026-12-21T01:00:00+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "300+ minors attend teen takeover in Discovery Green; 1 arrested",
-    "valueBillions": null,
+    "headline": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
+    "valueBillions": 4.0,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -2190,8 +2190,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "FOX 26 Houston",
-    "summary": "300+ minors attend teen takeover in Discovery Green; 1 arrested FOX 26 Houston",
+    "sourceName": "WSJ",
+    "summary": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers WSJ",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -2208,12 +2208,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTVZDSXZMWVlGR2FfbzFRS2ZabVE0UmszM3E1MDNqTnkyYlFKTlMwSTR4ZnBRckl1TDJhV1ExQWJRNm1oOU1kblgtay1PQlZnUjZJQldVNjJZT0pTYnlKcUhvU0Zia2VnbkNIQjl5UW1ad2hCUFVsRHZDbGtvZkpHV2RkUUxMZEdIYk5wU2p30gGTAUFVX3lxTFB2Nms4VGlfSU1YV2h3M0JNZG1xS2V4YThoT2RkcWtvUzExNjRBMHB6TXhCT244LTJMRlFHblBpN096azJOaGhxbm13X3RJRDlOd25BVVpSSHNtcTVRa0FTMUZ6VmY4aUhNRmR5dzhyVDl2dGI3RmhLOHQ0VEZnOFRJMk9RQTVXbTJPc3Y0NS0tZzJaUQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3NXRDE4T29zZ0s5SjVDWVo1OE9wVml1Ty0zMllTTnhSSEItZ3AxU2FFNFBHc1JCVW1HMFRkZTVTaU5pZG1MbGp6NkRwUnY3TkZEZFRLaGRQWnFKNFE0Z2FkQnotVmRBb3ZzU09XX3Z3WUZsTlhMTUdUUTJ6emZkQnpRaHpWN19qNkpvcGRXcjh0UVgtNlVXMUk1SVhtaGFRM2hTb2lGQXdmMkYxbHFRc1lHRlN4bXJF?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 20, 2026"
+        "date": "Dec 21, 2026"
       },
       {
         "stage": "Terms verified",
