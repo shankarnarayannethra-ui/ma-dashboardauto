@@ -3,7 +3,7 @@ window.generatedDeals = [
   {
     "id": "news-207c9abb4d68",
     "date": "December 28, 2026",
-    "publishedISO": "2026-12-28T17:28:47+00:00",
+    "publishedISO": "2026-12-28T17:29:43+00:00",
     "acquirer": "McGuireWoods Advises SPX Technologies on $61 Million",
     "target": "Aries Industries",
     "headline": "McGuireWoods Advises SPX Technologies on $61 Million Acquisition of Aries Industries",
@@ -228,7 +228,7 @@ window.generatedDeals = [
   {
     "id": "news-033bb1102cd4",
     "date": "December 28, 2026",
-    "publishedISO": "2026-12-28T14:55:40+00:00",
+    "publishedISO": "2026-12-28T14:52:00+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
     "headline": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
@@ -2101,12 +2101,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-93abe526a4fe",
+    "id": "news-75bd43f16de4",
     "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T16:37:48+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing",
+    "publishedISO": "2026-12-22T17:30:00+00:00",
+    "acquirer": "VINCI completes the",
+    "target": "nine highway concessions in India",
+    "headline": "VINCI completes the acquisition of nine highway concessions in India",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -2115,8 +2115,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Reuters",
-    "summary": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing Reuters",
+    "sourceName": "Vinci",
+    "summary": "VINCI completes the acquisition of nine highway concessions in India Vinci",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -2133,7 +2133,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDMyX200ZDdkWE9HYjVPb1Etd3Fhb0p1WlF0cmJJeUNURzdNb1ZNUEpucDNiakhZZExQZUFQajhIempBdUktUTRuODVxeEoyc2pjRHJ6QTZlcHkyRjNpamZQb3VIZHhzZ0VpSjBxZHdlNFFWaUdIWWZ1cjNNM3phTTcxdXJOcnRYNFZvRnNZOHMxd3BWQzhsYU1PUjdMUlFkbTRVcnl6ZFJCODZNZjhxc3lWZFhUQS1kQXlrMmVXNTZTOGpGeld1aEZnRQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeWZiY2YyY2tQeTJyZzgwbkswSjFyS01PNFcwcWNjejdHOHJyWDBZM2FLS1RhZVZycHJQcTRKZmpfTGN1VjZWYmhlSml0M0s4UU1FcHlqdHJBN0o1dVVMeUJ5RzVlQXR5U2pycHFidEN1YUNKVDdVWElzU3huOFoyalZvWF9Ib2VzVGtKaWRrSTRPT0NtZnpteU4wWm9MRlNyVGtOdFpmXzBfTDA?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -2176,12 +2176,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-6f5674e5c36c",
+    "id": "news-93abe526a4fe",
     "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T00:05:31+00:00",
+    "publishedISO": "2026-12-22T16:37:48+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Merger of two banks creates largest Black-owned bank in the U.S.",
+    "headline": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -2190,8 +2190,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "NPR",
-    "summary": "Merger of two banks creates largest Black-owned bank in the U.S. NPR",
+    "sourceName": "Reuters",
+    "summary": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing Reuters",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -2208,7 +2208,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdVB1OElGOU9xU0pqSlpsM0hRYXhGVGJoZThJV3RubDRUSWwwckd6WTNMN0pQQW1mM190X0pxSVh5VE5iTV9QSEVBVUxzZTRZZndFWFM1RzZHVXJ4ajNsaUpIUVhwck4zYTNNamF0Y2tJTmVfVTRmWmN3TFREMURSbWRfc0lRWmRsMmtzMkxsSHl2VHdRYkN2RGhDNUNnejlpTFpGM19aOFR2ZXhM?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDMyX200ZDdkWE9HYjVPb1Etd3Fhb0p1WlF0cmJJeUNURzdNb1ZNUEpucDNiakhZZExQZUFQajhIempBdUktUTRuODVxeEoyc2pjRHJ6QTZlcHkyRjNpamZQb3VIZHhzZ0VpSjBxZHdlNFFWaUdIWWZ1cjNNM3phTTcxdXJOcnRYNFZvRnNZOHMxd3BWQzhsYU1PUjdMUlFkbTRVcnl6ZFJCODZNZjhxc3lWZFhUQS1kQXlrMmVXNTZTOGpGeld1aEZnRQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
