@@ -76,6 +76,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-43620216ca62",
+    "date": "December 28, 2026",
+    "publishedISO": "2026-12-28T17:10:33+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Yahoo Finance",
+    "summary": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid Yahoo Finance",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUhwSzdGZG5CaVNHbVp5MjlFcW5XTG9FTUVRTzM4NUJCNTRpOW1oZXlIYzJwQ2ZOLWl2TUN6MVYwVVNlQUZ4ZHBna3ZkNW94OVlVbDBOY0FwTF9yNnh4OURrLUFVUkNVZ2M0Z1pFMDBVS05yX1VQZW55Wm9Id1puTlZydGs5XzN0R2pCUHBpc0tPdmR6dUM3a0l1cmx4Q1k?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 28, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-5f12e620a7e7",
     "date": "December 28, 2026",
     "publishedISO": "2026-12-28T15:25:51+00:00",
@@ -376,6 +451,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-84151b42f371",
+    "date": "December 28, 2026",
+    "publishedISO": "2026-12-28T01:10:00+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Celtics have a buyout-market weapon other NBA contenders can't touch",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Hardwood Houdini",
+    "summary": "Celtics have a buyout-market weapon other NBA contenders can't touch Hardwood Houdini",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX016bmN2U1hTM3NJMEUwMnBORHNJdklsQkVGVWhUc000S0ZYOVA4dUwxV1lmZlhOeFlrOG9qVUotc3VDMjRRQW50RDA4Ul9DYmJvWU1UVU03XzJma0tka1RFNndLbVAtc2RybnFsb3c2MllCVld2UEd5SEliZjBKeGZYenZReUJqZjdQZHdjaXFNNDFPRWFIdQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 28, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-3b9c6fa912d2",
     "date": "December 26, 2026",
     "publishedISO": "2026-12-26T10:59:00+00:00",
@@ -414,81 +564,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 26, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-59a7be828f16",
-    "date": "December 25, 2026",
-    "publishedISO": "2026-12-25T15:57:44+00:00",
-    "acquirer": "UP",
-    "target": "NS pull a dozen letters of support from",
-    "headline": "UP and NS pull a dozen letters of support from merger filings",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Trains Magazine",
-    "summary": "UP and NS pull a dozen letters of support from merger filings Trains Magazine",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM19GZFhqOFUyOXNqTHh5WDFLVXo0am1nSWprY3pjaGxIZzlIUndFUVluT2t6YU9reFljRW9iN09fQWpSUjBiNUJnWXdQRW9IZVhaWmJLTnNiZkN5elh1UUNVOVVVVk9Ia1dmR21IN0hUQmpZSGVVSG1kX1IyNDZ6ZUluQ1lSM1h3U19jSjV4VGh2YWpSWWYzY1hYcXZvbjlENmR6ZUNMMWQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 25, 2026"
       },
       {
         "stage": "Terms verified",
@@ -676,12 +751,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-0a40bfce26b7",
+    "id": "news-af73adc364c3",
     "date": "December 24, 2026",
-    "publishedISO": "2026-12-24T15:28:06+00:00",
+    "publishedISO": "2026-12-24T17:10:00+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+    "headline": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -690,8 +765,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "BBC",
-    "summary": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover BBC",
+    "sourceName": "The Guardian",
+    "summary": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals The Guardian",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -708,7 +783,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pcU5FdTNKUDVEWVJVSTlPQ3J1VmxZcllxa21kOHB2YWpRVVUxbWszcU1HNEZMdXhFTFpyR19wcUF6VDU5ZXZ0dnQya0gwaW5FTFV4Nndka1N4VWs?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWmpZQW91WjRUN0U3UUVncFBVTDhaOXoxRi1WbmpVUEgyUEltSllfenVRVGQ1YXVrM2EydEdTdmlHX0pQSW5Qb0ZGODd4OHlhSjJuV0ZSeTAxU3VXRTRBTVo5RlpoUm5nUEp2Y0UzX2FVcndSczN2QjFPMzc5OHA3T3RmOWVhM1FZcTNEVS1YdE9lQlN2QkxZNi1tbWJqT3UwZ0JmdTZGU05KdjFC?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -751,13 +826,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-624fd60e119c",
+    "id": "news-0a40bfce26b7",
     "date": "December 24, 2026",
-    "publishedISO": "2026-12-24T15:23:04+00:00",
+    "publishedISO": "2026-12-24T15:28:06+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer",
-    "valueBillions": 38.5,
+    "headline": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+    "valueBillions": null,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -765,8 +840,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Reuters",
-    "summary": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer Reuters",
+    "sourceName": "BBC",
+    "summary": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover BBC",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -783,7 +858,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pcU5FdTNKUDVEWVJVSTlPQ3J1VmxZcllxa21kOHB2YWpRVVUxbWszcU1HNEZMdXhFTFpyR19wcUF6VDU5ZXZ0dnQya0gwaW5FTFV4Nndka1N4VWs?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -976,6 +1051,231 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-fbac49488ae1",
+    "date": "December 24, 2026",
+    "publishedISO": "2026-12-24T10:44:00+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "WSJ",
+    "summary": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears WSJ",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbjRSN2JmNE5feWFWR28zWktua1YwUF9mZ3RQUkJFempHSnIteW16OVZpRVdKUzlWZFZ0cGVzWVVTZC1ITzZHWGkwM204WWN6X09FbXVpRElSQ1Z5bm0zNzNXdjh4ZlFJd25icnZuRk9CWUFvbkU5Y0lKVmMzX3Y3RHFaRXJyWHdjdFRuM21mZHRSNGZtWEkxQ3A3YWttR0MzNjllMnk3NU5oV3hJUV9xRzlwd3FhMi1Lclc2eTRR?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 24, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-87a6b840347c",
+    "date": "December 24, 2026",
+    "publishedISO": "2026-12-24T08:00:00+00:00",
+    "acquirer": "Watkins Advises Financing Sources on Ares’",
+    "target": "XPLR Infrastructure",
+    "headline": "Watkins Advises Financing Sources on Ares’ Acquisition of XPLR Infrastructure",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Latham & Watkins LLP",
+    "summary": "Watkins Advises Financing Sources on Ares’ Acquisition of XPLR Infrastructure Latham & Watkins LLP",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaTY4d1JpNTNMU0R4dFZsM1hoVllmbFpzVnhDQ0FfZjdlNzRVb1BSenRQcU5GY1ktZURlMHFqRXRBSEJZSjI1QTl6OU5zdksySXprMmM1WV9kbmRFQ015Wm5hYlFJanFrLWpiWndpc1BEclBtdFotZXA5REhlLWxjV0NkQkctV2dfamZ0LTBuRGNDOUVvSEdQMHY4ZWlyblRPaVNleWdndzlXb2NYYm5F?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 24, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-624fd60e119c",
+    "date": "December 24, 2026",
+    "publishedISO": "2026-12-24T07:11:02+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer",
+    "valueBillions": 38.5,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Reuters",
+    "summary": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer Reuters",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 24, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-ff31ae08c697",
     "date": "December 24, 2026",
     "publishedISO": "2026-12-24T03:08:00+00:00",
@@ -1051,13 +1351,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-55f88b1f003f",
+    "id": "news-6ef812ea8481",
     "date": "December 24, 2026",
-    "publishedISO": "2026-12-24T02:04:13+00:00",
+    "publishedISO": "2026-12-24T01:04:10+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Nashville Soccer Club Acquires Up To $2 Million Cash From Charlotte FC For Matthew Corcoran",
-    "valueBillions": 0.002,
+    "headline": "China’s robot takeover",
+    "valueBillions": null,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -1065,8 +1365,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Nashville SC",
-    "summary": "Nashville Soccer Club Acquires Up To $2 Million Cash From Charlotte FC For Matthew Corcoran Nashville SC",
+    "sourceName": "Financial Times",
+    "summary": "China’s robot takeover Financial Times",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1083,7 +1383,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbzFYaWZYSGpFMUdYRUh2YkdLNU9hNXRJOE1tUkVTSnRlcm55Zk00ckctTEYzVTZPX21JT0EwZlN2Smh4M3lGWlRXa0pKSHFXRHZvSzljT3FpX0F0RVRwS3JaeklnaTNKTnk1cG9EMjQ3RElhZFF2dGpUZlFrVWxrWGQwazhucXV1TmpvZFhQTWx6VnpnVDdVT1N4VjR4aFpvSjg1LVc5Q3p0Vk5zT1YyZmNkRVR0RWZabENNNHFpaEg?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTZ5TzBfcy14aTRmbFJRYnlLVlpkTkQ0Q0hKTW9zeEphUVhwVXVTYldMVFdqckFyTkxOQU1NSzl3SEVkWXM1STVNOE1hYnQzajlhR25kN3NQdkYtVnBtTHlUeUpyNzdrSVk2TVdlNm1QTmt2V3JTTHRKMGtTQmZZaGJ0d0Y?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1126,12 +1426,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-629bb4fa3ad3",
+    "id": "news-1383259abd2d",
     "date": "December 24, 2026",
-    "publishedISO": "2026-12-24T02:04:13+00:00",
+    "publishedISO": "2026-12-24T00:03:33+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Nashville Soccer Club Acquires Attacking Midfielder Malachi Jones From New York City FC",
+    "headline": "Seattle superintendent outlines merger plan, enrollment goals",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1140,8 +1440,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Nashville SC",
-    "summary": "Nashville Soccer Club Acquires Attacking Midfielder Malachi Jones From New York City FC Nashville SC",
+    "sourceName": "KOMO",
+    "summary": "Seattle superintendent outlines merger plan, enrollment goals KOMO",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1158,7 +1458,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNjU4YWczYkFqRXl1NWh2X1I5c2YwUzM4cDF1SWJLYm4yU0lLeGw4VTZHWG4tRTBraExNZWJSY01HTXdmWHNoVXhQc0lFMXdsTldIN3ZVNlBsZk83WGdRZll4VWRIN3NUelVrUDM4NFgta29WRERpYzI3dHpjeDU2RnpwU25raWVGR25SRWJuY0hmV1JMLTBJZ0Q0NExPREFUelIzUi1PVVVlS3Z5aWNR?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNR3hIRkNPd2o4RVl0QTNHOGFHa01jVXM5d1ZLSnV4Tk02ZUhDSEY3S2p3ak5ESi1TSG93YzBZWUhob0VzZU1ydDhmdUktYW04MW9IdG4xY0Z6cGtxckp5RVdwSVZQMTl4Ui00bHptZlFjSEJTWFBodVpqd2hjZXhQMi1vZlBxZW5BdmROS3RVQlI0TUo2b1NKOHl2QUNUZE5tcUJsSDRsMmhXcER1TmlPN2pRcVNEam8zSlIyV1Jia1VXb1Z3Z2tkLTFvUnVab3RubV9SZTlmZ0ZOVXJWWlJTQkkzM0RJME4zVHdxenYzempDREJkVGgxdXExTTBDTmhYRlJ0NFdFYWNCTEtodkNXUE5KemxIRzN0ejdkNEMtbEozUQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1276,12 +1576,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-5c011a840322",
+    "id": "news-1153cc650b5d",
     "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T19:25:20+00:00",
+    "publishedISO": "2026-12-23T21:00:55+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning",
+    "headline": "Atlanta-based Firm Acquires Huntsville’s Watercress Shops",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1290,8 +1590,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Forrester",
-    "summary": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning Forrester",
+    "sourceName": "Huntsville Business Journal",
+    "summary": "Atlanta-based Firm Acquires Huntsville’s Watercress Shops Huntsville Business Journal",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1308,7 +1608,82 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFo1dWh1QjFvVlRNaUVCa2JXUGhMRWc4Qkd1bmdVZGlCYnZ3T1dFOVlWTXZ6Vkd0Z2VSRGc0UW52bnF3NFpEbVVXejlOWDYwNmY5Q01XRjRIQnN2VkpaNE02aHp4LTRvbm9veXNXTHQyUWc0MDZWMVlhZFpRdVJnOWs0ekd1VG94OThFdE5HZzRSNERXcVRNbFo5XzB5dXZD?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGdqX0lXUEUzYjJCWUpQWnJrNGhRZUhIaVkxRFRlcHNYRkNXdGJXQXFHMWlmU1cxdFBJa1o0SkxaOUpyeGpia2R0akh3LWZoaFBGMlcxU2M1S3cxOE5Nc1FKWHNfcU5ya1lrcWdNSUE1Zk9qRGZkRVBVbmdFemZFNTItMXBOdGdFSC1qdHllZ244T0FMMVRHczFzZ0UyaGtQU082WDI2eDZXWDVPcE9OOA?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 23, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-9b7674ff1fe3",
+    "date": "December 23, 2026",
+    "publishedISO": "2026-12-23T20:20:15+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Florida acquires Clearwater Beach land for $20.5 million",
+    "valueBillions": 0.021,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "St Pete Catalyst",
+    "summary": "Florida acquires Clearwater Beach land for $20.5 million St Pete Catalyst",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkV6UUVGZGpIQ2RhZk9UN3VyNXlYWWZqTWw0dV81T296SlVFVEVWaXg4X1hrY2ZLbzZHSVdYdjRYYUw1UGNrMnhXU3ItcHZUeHdyVTY1QW1GcG50T3BKLWZFcUl5b19mVmpha1B6a0dHd3gyeDFIcGdONFhZQURsSTVZS2JmMlpWMGJN?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1726,81 +2101,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-5a5b9b135169",
-    "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T15:06:14+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "The B2B Acquisition Tactics Fraying Customer Trust",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Harvard Business Review",
-    "summary": "The B2B Acquisition Tactics Fraying Customer Trust Harvard Business Review",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YT2h3TllXTWV5S3pEdkhHMENqdmVCMjlNYURRNW1MbXFkUGtjX19sNTN5X3J3NHVfNUV1c1gtQm11dXJzaG1oaGk2MW5QbXVUM0ZkZ2VxODNjQ2haMHBEMk9VMlFhM0dLRVZWYkgtTGtRNzc4Q1Qxa1NQRkNyQXc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 23, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-b2b672a80dc1",
     "date": "December 23, 2026",
     "publishedISO": "2026-12-23T11:00:21+00:00",
@@ -1914,306 +2214,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 23, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-e2799b74157b",
-    "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T19:47:03+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Atlanta United Acquires Up to $125,000 in General Allocation Money from San Diego FC",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Atlanta United FC",
-    "summary": "Atlanta United Acquires Up to $125,000 in General Allocation Money from San Diego FC Atlanta United FC",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmdHb21uV3BsQjFQX0NfZ29tbWtKRlY3WjhfNnk2MU94a09abDdVRDBrTTdPNEMtZzZRTWdJNTVSODJYXzMxOUtVRkphbVFJdVVPR2NkM0c5cklKbEpXbnBQbF9QMURCV09KN0hkTnNHQmE0SkoyNm5KVWxOeTIwWmRNVVNrbDRMc0h4R1RrM3pHWmtjR0cwYklZWUgzTURQM0tSVmZWeG5TWk9DVkNFaS1GUkFKOEhPQ3ZiYkZ1bE9HSmc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 22, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-e99434163ec9",
-    "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T18:00:00+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Skydance Sent a Handful of Employees Who Took Buyout Offers Too Much Money — and Asked Them to Send It Back",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Variety",
-    "summary": "Skydance Sent a Handful of Employees Who Took Buyout Offers Too Much Money — and Asked Them to Send It Back Variety",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2RrZnZldVJ1YUxUS3VaSkMtSk95NmltZmozR0o3cTNlWWwyLV9Ocm9ielpRRTM1bkQ0WEhIdFJuUlBHRzc5bDRiMHRaMmFPZERYRTFxLVlfZFZKTXBJQkV1aXA0V1RpYU5DNHVyVzRMdW9vUUY0N2Y5RWpkSG81bnZ1RDBlWUFYdkloU1pKcXJ3Nzg3U0dGM2xYc013amlJ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 22, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-75bd43f16de4",
-    "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T17:30:00+00:00",
-    "acquirer": "VINCI completes the",
-    "target": "nine highway concessions in India",
-    "headline": "VINCI completes the acquisition of nine highway concessions in India",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Vinci",
-    "summary": "VINCI completes the acquisition of nine highway concessions in India Vinci",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeWZiY2YyY2tQeTJyZzgwbkswSjFyS01PNFcwcWNjejdHOHJyWDBZM2FLS1RhZVZycHJQcTRKZmpfTGN1VjZWYmhlSml0M0s4UU1FcHlqdHJBN0o1dVVMeUJ5RzVlQXR5U2pycHFidEN1YUNKVDdVWElzU3huOFoyalZvWF9Ib2VzVGtKaWRrSTRPT0NtZnpteU4wWm9MRlNyVGtOdFpmXzBfTDA?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 22, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-93abe526a4fe",
-    "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T16:37:48+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Reuters",
-    "summary": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing Reuters",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDMyX200ZDdkWE9HYjVPb1Etd3Fhb0p1WlF0cmJJeUNURzdNb1ZNUEpucDNiakhZZExQZUFQajhIempBdUktUTRuODVxeEoyc2pjRHJ6QTZlcHkyRjNpamZQb3VIZHhzZ0VpSjBxZHdlNFFWaUdIWWZ1cjNNM3phTTcxdXJOcnRYNFZvRnNZOHMxd3BWQzhsYU1PUjdMUlFkbTRVcnl6ZFJCODZNZjhxc3lWZFhUQS1kQXlrMmVXNTZTOGpGeld1aEZnRQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 22, 2026"
       },
       {
         "stage": "Terms verified",
