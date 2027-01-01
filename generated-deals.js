@@ -1,6 +1,156 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-f561af21c1ce",
+    "date": "January 1, 2027",
+    "publishedISO": "2027-01-01T15:59:59+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Orlando Pride SC acquires forward Haley Hopkins from Kansas City Current",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Orlando City",
+    "summary": "Orlando Pride SC acquires forward Haley Hopkins from Kansas City Current Orlando City",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0V4Qk5lU05rTjJMdzViS1J3UWo1eldIMHBxeHpkeURTZWlrczRVU3lNdk5WRjNFYzVfbnFwc0hIZWt2NUctV0toS0htNDRoWmNiYVdYU3ozWUc1ZnZJWm9ldnN2OGJZYlNWTlY2OTQ0OXhhNGhqaUpjbmZJUkM2MGZ4OVUtTUxvaFFhOV9QTkl5S0l6MTNqMV8yMmk1M2MtSjVMa0d2blljOFJUbzNrZGUxYw?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Jan 1, 2027"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-1c579419eaef",
+    "date": "January 1, 2027",
+    "publishedISO": "2027-01-01T10:00:00+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Occidental Petroleum: A Cheap Permian Play—and a Potential Takeover Target",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Barron's",
+    "summary": "Occidental Petroleum: A Cheap Permian Play—and a Potential Takeover Target Barron's",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeE5jcTVGQnRILUtuN2lWa3ltbjR0Y1hzbnZjaHFjMm9GUi1BczFZaVItdXE5WjFpUzIxX2VfSDZtWERCLUVoTUwtbGdhQXk4OTl5REFqNGpEZmRKNEVfb3JJWjlyU0lUSWlxRXNodTNORU5vQlpNTERWVk9KNVNlM0VRMWEyLXl1QWl3dzFoNEs?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Jan 1, 2027"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-bb515a32769d",
     "date": "December 31, 2026",
     "publishedISO": "2026-12-31T23:35:00+00:00",
@@ -76,6 +226,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-f0437c4a9d57",
+    "date": "December 31, 2026",
+    "publishedISO": "2026-12-31T22:45:23+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Draymond Green receives bad buyout news after Wizards trade",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Yahoo Sports",
+    "summary": "Draymond Green receives bad buyout news after Wizards trade Yahoo Sports",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM3pBWnlhWnRpOFVNdlVVTDhDaTV3aHRheTBiaFpLeHZBX0t4bnNBMHFBdmc3N2ZiYklXXzE4bGFQTU02aWNJdmZtSTkwSzczaHA5ZUgtNzBPWDVRZkwwTVVJZ25fSTRfQkE2VjU1N0JkWVlTd0RoUWN0UEFaT2pZeE05b0J6Vl9JQVEyY1M5cDI?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 31, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-8a8b64aa99a8",
     "date": "December 31, 2026",
     "publishedISO": "2026-12-31T22:13:53+00:00",
@@ -109,6 +334,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmI1Q3p1b0hJNlA4SjlFNkhBc2NTOXh3NWJBZlVZQURndm51cXdJM2Q4Z3ZTRlNrMHkwbllzaDlleGRYY2YyNDhGY3NWeUt1UVprNThNak45VXJ4Wk9FMUdBcllFN3ZkbTFET2FaMVE2VXVYOHpEWnBJUWk5RVREeUVZTkFZQlFaZzU1ZFF3V3VmdUU2bFBDU2hqUnp0VTVsRFVn?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 31, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-2f88fea08968",
+    "date": "December 31, 2026",
+    "publishedISO": "2026-12-31T21:29:52+00:00",
+    "acquirer": "Eighth Credit Union",
+    "target": "a Community Bank in Fourth Quarter Puts Tax and Regulatory Disparities in Focus",
+    "headline": "Eighth Credit Union Acquisition of a Community Bank in Fourth Quarter Puts Tax and Regulatory Disparities in Focus",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "ICBA.org",
+    "summary": "Eighth Credit Union Acquisition of a Community Bank in Fourth Quarter Puts Tax and Regulatory Disparities in Focus ICBA.org",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbWdJREM5ZTdnYnRKZFZLRDZ1WENORUlhYzVsd0JCX0JUalRNSEp6aDloMkN4eVNwRUM1S19tU00zXzBIa1RUTXE0cTBmdmF6STNEZ3BBQnMyQUVyVDZldTBhTm5iZ1ljTVlhYV8zeDdNeUViVG5Vb2ZVd0FPRHVBM1RMTW04cUF3UV85c2hjWjB5RUI0ejdWcjFzcmpncUtjcVhCSlhLUXQ3T0R3SW1hSFVmZ1I3Z3BHemZIcUxXTzhlaWRxbm9tN0dwQzlfc3JoSEx1SXlJdWVLcVZlaUFKdkhIUFA?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -901,12 +1201,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-afbae4cd3056",
+    "id": "news-e49294df16d6",
     "date": "December 30, 2026",
-    "publishedISO": "2026-12-30T17:57:57+00:00",
+    "publishedISO": "2026-12-30T18:06:05+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "CDS Adds Waconia Office in Peterson Company Merger",
+    "headline": "Inter Miami CF Acquires Defender Elías Báez from Atlanta United FC",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -915,8 +1215,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Inside Public Accounting",
-    "summary": "CDS Adds Waconia Office in Peterson Company Merger Inside Public Accounting",
+    "sourceName": "Inter Miami CF",
+    "summary": "Inter Miami CF Acquires Defender Elías Báez from Atlanta United FC Inter Miami CF",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -933,7 +1233,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS2h2al9GUHU3c3hPMXoyXzh4MzFHckFzNFlVQVF2a1I4Sm5CVE9tUk9lNTZNdDFsQVZWLVdQTThKVjJEQjQwSXhSem1RVm1YdXJIUVJVMnFrUFd5ZDZLSE5VQVFEODlvMnE1SXc0VG5jY09keTVEX3FuNXRRYkhSaFM3dlhRc3ptZUk3UDNjLXQ2SGxPU3dxanAwaGpQdw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORDh0Y3BIUE40M2EyODVtWlFhN2hnWkU4amZYWEJCemhOWGVuSXdMc1ItNjk1U2VkMlFsWDB4NFFGYVRSQktONW5ac2QtLTJ4WVFPTURGeURkYzFaalpSR1pNMFZqaGJmRVlXYTlUWXNnZWNJLW1qOEpicU1hLTcyaUFmMDIza3ZKZFFSNENnU2ppU3VFSUppVGtxR09SRHdwSFE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1201,81 +1501,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-0fea513460a3",
-    "date": "December 30, 2026",
-    "publishedISO": "2026-12-30T03:38:21+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "DEC and Open Space Institute Announce 2,230-Acre Land Acquisition in Essex County",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "New York State Department of Environmental Conservation (.gov)",
-    "summary": "DEC and Open Space Institute Announce 2,230-Acre Land Acquisition in Essex County New York State Department of Environmental Conservation (.gov)",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0ZYNEs2SUZzZEYyTURhZk9ybzB5dmRRQ2FKNHhsbDBRaVpKM1JsU0Z0QUxsWnNYZGUxamFhUE5iZXFPOEpFZEFCQmZ6LWRqb0luQ3k2Rm1JRTVKVjFwYU9SckRFT1BjSDZFczBSaWIxMHgxZzIxNnlpYUczU1EtXzN3M21jaVJpZW8wS2k0cjZWZWRVRXh1QVg0eXZrTGNBSVNtQ3dPT1E3N3NKUGlYdExNaklBSWM5eVR3QVVhY0hyQTRFWnc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-c92758a482b3",
     "date": "December 29, 2026",
     "publishedISO": "2026-12-29T21:36:16+00:00",
@@ -1309,81 +1534,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ0I5TUQ1XzBlSHQwT1N2bWlOSFAxM2FHdmgyanZ6UElteHI0Z1dmRldhXzBjRWRkbHNCOElkamJPZzc0Z3FiRVVTVHFOaVdabmdwdWtEc3BzU2d6V19vLUNLa0gtZDBEVVk2VUxsTlgtMWlNOGhWWlZZRWlnRHoxMXdmYVNZamV0N0VCcw?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 29, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-3fba6681ebe3",
-    "date": "December 29, 2026",
-    "publishedISO": "2026-12-29T20:12:27+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Wolters Kluwer acquires AgileMD to expand clinical AI",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "MobiHealthNews",
-    "summary": "Wolters Kluwer acquires AgileMD to expand clinical AI MobiHealthNews",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb0U0aWxBc1oxc0FZaXNNQzVQNzdXVjFmTUk1eDg0TjB6RFhqenZfMnJWY1pvbjVSbXlGendXYjFLVml6NHVYb09DNDFaTHJGdHRDNE5Hd1RHUktnNHA5RHZzQmJ4SVY3V0xZWklRdk9oVGxreVFRX0M4ZU1NUTJ5NnFpeDd4NnpSemVIbjZaYw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1534,81 +1684,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTBpMlBlWmdWcHc2V2gxVWRLeFpwTW1pSlVieF96VFVIOFBtS2w0Q0F3UXVYekpZOTdVRVllejZpOTViTlBscy1yNlp0NUZDM0dDTzBYSHZhamFaNXlZMlMtRkNhYlg0eFlXTERrUm9vQ0VMcWhOQWZoYVNOSUFIdEw0S1JOaE1LT29nNU4xeGE1LWNld0FrMF9PRVNBOXVZaUd4Zw?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 29, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-6e2c0360a831",
-    "date": "December 29, 2026",
-    "publishedISO": "2026-12-29T17:59:22+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Seattle Reign FC Acquires U.S. Women’s National Team Forward Michelle Cooper from Kansas City Current",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Seattle Reign FC",
-    "summary": "Seattle Reign FC Acquires U.S. Women’s National Team Forward Michelle Cooper from Kansas City Current Seattle Reign FC",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWxLcGlWU0tzNUROT2FyN3BvVXJUWnpORXBfRHp5XzdRbGZzTXJkWGhRaEpKMklFUm52Y1ZZWURXV1Nna3RrTmtKMm84UmdkaDAzY1UzYzdxS003bUFFdGxTRzIyRDFwdVQ5bVJyUi02R3VPejhBMk9VTFo1RWs5WlU3QnhDTUhJenZNSUdPZmFaeEhBa2NFQi1QdHhwd0hTMTc2MXJXRHRKZnJXVmdPRTF1NG1HQzFpSkhINlNUa09kMzdhdVE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -2139,81 +2214,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 28, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-c54e41ec290e",
-    "date": "December 25, 2026",
-    "publishedISO": "2026-12-25T15:57:18+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Buyout complicates potential coaching change in Pittsburgh",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "NBC Sports",
-    "summary": "Buyout complicates potential coaching change in Pittsburgh NBC Sports",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNejhFd0dLMEhmYWR0aVZBM1U4ZEVvOUxQTDBtbGJKbUtjWGVCTzlSVVVMRG1iRHNNTk1wTVg5VUxYSjFJNFBDYnpLUGZTdmtVWm9LT0x5VlhwSU04dzFoNjFQZ19ELW5HYzRFS3RtSk9qMWxNbjNaRjIxNTFRLVNOb0dITS1DYlB1a1JpMGJOVHJqcV8wRDNBMGg5Ujl5TXZHeHFEUDZLNXVFY3N3Skh4c1VlWnI3aGxyUzhhaQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 25, 2026"
       },
       {
         "stage": "Terms verified",
