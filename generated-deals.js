@@ -1,12 +1,12 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
-    "id": "news-f561af21c1ce",
-    "date": "January 1, 2027",
-    "publishedISO": "2027-01-01T15:59:59+00:00",
+    "id": "news-1c579419eaef",
+    "date": "January 2, 2027",
+    "publishedISO": "2027-01-02T04:30:57+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Orlando Pride SC acquires forward Haley Hopkins from Kansas City Current",
+    "headline": "Occidental Petroleum: A Cheap Permian Play—and a Potential Takeover Target",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -15,8 +15,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Orlando City",
-    "summary": "Orlando Pride SC acquires forward Haley Hopkins from Kansas City Current Orlando City",
+    "sourceName": "Barron's",
+    "summary": "Occidental Petroleum: A Cheap Permian Play—and a Potential Takeover Target Barron's",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -33,7 +33,82 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0V4Qk5lU05rTjJMdzViS1J3UWo1eldIMHBxeHpkeURTZWlrczRVU3lNdk5WRjNFYzVfbnFwc0hIZWt2NUctV0toS0htNDRoWmNiYVdYU3ozWUc1ZnZJWm9ldnN2OGJZYlNWTlY2OTQ0OXhhNGhqaUpjbmZJUkM2MGZ4OVUtTUxvaFFhOV9QTkl5S0l6MTNqMV8yMmk1M2MtSjVMa0d2blljOFJUbzNrZGUxYw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeE5jcTVGQnRILUtuN2lWa3ltbjR0Y1hzbnZjaHFjMm9GUi1BczFZaVItdXE5WjFpUzIxX2VfSDZtWERCLUVoTUwtbGdhQXk4OTl5REFqNGpEZmRKNEVfb3JJWjlyU0lUSWlxRXNodTNORU5vQlpNTERWVk9KNVNlM0VRMWEyLXl1QWl3dzFoNEs?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Jan 2, 2027"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-67de1108ffe4",
+    "date": "January 1, 2027",
+    "publishedISO": "2027-01-01T23:30:36+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "German Competition Act Amendment, Part I: Impact on Merger Control",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Jones Day",
+    "summary": "German Competition Act Amendment, Part I: Impact on Merger Control Jones Day",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZTdtWWRSRXJPTlotR3NjNGJDdC1aQzVYR3E1NUJTWWRCVlVOOThhZDZnbjRBcGwzbTBPVzJMOVkxVThuMmJIZjVfYnNpaFcxS091V2VBc3JPSk55cndabF9Hb3V5LTBHanNoY09KSVFvamF2ZVZocTZTV1M5aDBPODJMcC1IbDFQWUJnaGp2R3haN05Fd0hvYzFwUHY0STNmdUVXdlNSNXlKVXN4d0E?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -76,12 +151,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-1c579419eaef",
+    "id": "news-f561af21c1ce",
     "date": "January 1, 2027",
-    "publishedISO": "2027-01-01T10:00:00+00:00",
+    "publishedISO": "2027-01-01T16:00:47+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Occidental Petroleum: A Cheap Permian Play—and a Potential Takeover Target",
+    "headline": "Orlando Pride SC acquires forward Haley Hopkins from Kansas City Current",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -90,8 +165,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Barron's",
-    "summary": "Occidental Petroleum: A Cheap Permian Play—and a Potential Takeover Target Barron's",
+    "sourceName": "Orlando City",
+    "summary": "Orlando Pride SC acquires forward Haley Hopkins from Kansas City Current Orlando City",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -108,7 +183,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeE5jcTVGQnRILUtuN2lWa3ltbjR0Y1hzbnZjaHFjMm9GUi1BczFZaVItdXE5WjFpUzIxX2VfSDZtWERCLUVoTUwtbGdhQXk4OTl5REFqNGpEZmRKNEVfb3JJWjlyU0lUSWlxRXNodTNORU5vQlpNTERWVk9KNVNlM0VRMWEyLXl1QWl3dzFoNEs?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0V4Qk5lU05rTjJMdzViS1J3UWo1eldIMHBxeHpkeURTZWlrczRVU3lNdk5WRjNFYzVfbnFwc0hIZWt2NUctV0toS0htNDRoWmNiYVdYU3ozWUc1ZnZJWm9ldnN2OGJZYlNWTlY2OTQ0OXhhNGhqaUpjbmZJUkM2MGZ4OVUtTUxvaFFhOV9QTkl5S0l6MTNqMV8yMmk1M2MtSjVMa0d2blljOFJUbzNrZGUxYw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -334,81 +409,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmI1Q3p1b0hJNlA4SjlFNkhBc2NTOXh3NWJBZlVZQURndm51cXdJM2Q4Z3ZTRlNrMHkwbllzaDlleGRYY2YyNDhGY3NWeUt1UVprNThNak45VXJ4Wk9FMUdBcllFN3ZkbTFET2FaMVE2VXVYOHpEWnBJUWk5RVREeUVZTkFZQlFaZzU1ZFF3V3VmdUU2bFBDU2hqUnp0VTVsRFVn?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 31, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-2f88fea08968",
-    "date": "December 31, 2026",
-    "publishedISO": "2026-12-31T21:29:52+00:00",
-    "acquirer": "Eighth Credit Union",
-    "target": "a Community Bank in Fourth Quarter Puts Tax and Regulatory Disparities in Focus",
-    "headline": "Eighth Credit Union Acquisition of a Community Bank in Fourth Quarter Puts Tax and Regulatory Disparities in Focus",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "ICBA.org",
-    "summary": "Eighth Credit Union Acquisition of a Community Bank in Fourth Quarter Puts Tax and Regulatory Disparities in Focus ICBA.org",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbWdJREM5ZTdnYnRKZFZLRDZ1WENORUlhYzVsd0JCX0JUalRNSEp6aDloMkN4eVNwRUM1S19tU00zXzBIa1RUTXE0cTBmdmF6STNEZ3BBQnMyQUVyVDZldTBhTm5iZ1ljTVlhYV8zeDdNeUViVG5Vb2ZVd0FPRHVBM1RMTW04cUF3UV85c2hjWjB5RUI0ejdWcjFzcmpncUtjcVhCSlhLUXQ3T0R3SW1hSFVmZ1I3Z3BHemZIcUxXTzhlaWRxbm9tN0dwQzlfc3JoSEx1SXlJdWVLcVZlaUFKdkhIUFA?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -826,81 +826,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-708cc8771338",
-    "date": "December 30, 2026",
-    "publishedISO": "2026-12-30T22:43:50+00:00",
-    "acquirer": "Watkins Advises Entrust in",
-    "target": "PlainID to Build the Enterprise Trust Layer",
-    "headline": "Watkins Advises Entrust in Acquisition of PlainID to Build the Enterprise Trust Layer for Agentic AI",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Latham & Watkins LLP",
-    "summary": "Watkins Advises Entrust in Acquisition of PlainID to Build the Enterprise Trust Layer for Agentic AI Latham & Watkins LLP",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU2s1VEo1cUlILUxtRXFfNFVfUDFIRVdZTDdEbllvXzNjZlI4OU5xUTc2MnNQOERWa2QtVW52T2tObWV2cHp6WWhYU0xNSFFFb05LT0dFMS1Ma0JyZmdyTTBvWVUxMEszSjh5MjZsNmx2N2JGdXFKeU1JcnNEV2VDazZjTC1KTlZ0RkdFOUpyZ0laNDRkMmgwcU9TRzB2Vkl2R3VzcDhLWmZCUmZjVGw0ODZLZnhIVnJUOVdyaHdldWVDSHJVb1JjWWxR?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-fdca72f42f40",
     "date": "December 30, 2026",
     "publishedISO": "2026-12-30T22:36:15+00:00",
@@ -1159,81 +1084,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lRUV4M245Tno2OUtXSEh3R2pKWU9VLXZ2WENqLTREWmRxTjVhWTRnWmp2Y1hOMVhCcy1LMGJLVkdFbWVJdHc3cE1xVjRMdThQWjRDd2VGT3lNRV8xOEk3UG5PR0llSFYyb2c?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-e49294df16d6",
-    "date": "December 30, 2026",
-    "publishedISO": "2026-12-30T18:06:05+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Inter Miami CF Acquires Defender Elías Báez from Atlanta United FC",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Inter Miami CF",
-    "summary": "Inter Miami CF Acquires Defender Elías Báez from Atlanta United FC Inter Miami CF",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORDh0Y3BIUE40M2EyODVtWlFhN2hnWkU4amZYWEJCemhOWGVuSXdMc1ItNjk1U2VkMlFsWDB4NFFGYVRSQktONW5ac2QtLTJ4WVFPTURGeURkYzFaalpSR1pNMFZqaGJmRVlXYTlUWXNnZWNJLW1qOEpicU1hLTcyaUFmMDIza3ZKZFFSNENnU2ppU3VFSUppVGtxR09SRHdwSFE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1576,6 +1426,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-3fba6681ebe3",
+    "date": "December 29, 2026",
+    "publishedISO": "2026-12-29T20:12:27+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Wolters Kluwer acquires AgileMD to expand clinical AI",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "MobiHealthNews",
+    "summary": "Wolters Kluwer acquires AgileMD to expand clinical AI MobiHealthNews",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb0U0aWxBc1oxc0FZaXNNQzVQNzdXVjFmTUk1eDg0TjB6RFhqenZfMnJWY1pvbjVSbXlGendXYjFLVml6NHVYb09DNDFaTHJGdHRDNE5Hd1RHUktnNHA5RHZzQmJ4SVY3V0xZWklRdk9oVGxreVFRX0M4ZU1NUTJ5NnFpeDd4NnpSemVIbjZaYw?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 29, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-cb747259c9b0",
     "date": "December 29, 2026",
     "publishedISO": "2026-12-29T20:10:06+00:00",
@@ -1609,6 +1534,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLUdtNmF4OTBUblE3X1V1Sm1QbVM0U3hLUXBwX1Q4ZE4xXzUxZ1dMTzdwVXh0ZFhsNGl0YWZURnhyZzZjcVc2S04xRlpoOExBUUdUb0NxV3I4ckE0ZS1ZeWVDWE85Y2FjS0xyWTBncW91UEVNcl9VM1JsclNPaVVlSnUyVVJBRC0tUi1lLU03ZW81SnBvWkoyS2hDSHIwT1BkQVlzVlRjSFlER2JtVnVuTzgzRGZGTUtiTzNoTFlRMjl6dV96R2lveWVJaGZfUC1SanFJWTUyZEJhNFE?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 29, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-0b96d3540d00",
+    "date": "December 29, 2026",
+    "publishedISO": "2026-12-29T19:12:52+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Air taxi company Wisk Aero to lay off hundreds following Archer takeover",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Los Angeles Times",
+    "summary": "Air taxi company Wisk Aero to lay off hundreds following Archer takeover Los Angeles Times",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOUlwVnZ3V0FQV0tPVE5CNkROX2lqd1VfWDJXZ0FtOGk3MG1DbTJDcjgwakE4blF1c3BMQ1VJWGpSZzJoc2QtTTFFLWVNc2M5OXNxdmU4aHVLQVVpQmsxMlN3NjNZd1E2ZkpBbV91bi1xMTkxZW95WTdCOTNiUHVpSkFMcnFURWlKbEhZM1FCTWlxMGZNdkFVd2tEVU5OZUVPNXlud0lYRERrX3d0YXh5eXNma21xanlvSzVtQjFhZw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1951,6 +1951,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-82457a1ec74b",
+    "date": "December 28, 2026",
+    "publishedISO": "2026-12-28T22:01:16+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "18 people charged in Dallas-based bank takeover scheme",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "NBC 5 Dallas-Fort Worth",
+    "summary": "18 people charged in Dallas-based bank takeover scheme NBC 5 Dallas-Fort Worth",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX1JiUGR3UVc4T09vN1M5akF1cGpnbFJkMnRNNVpvaTJSTThBTjhobXBYZGN4Ulp2MHBSVjA3TXpXc0N4cmZvelVlMUQtcURqRWF2T3Z3OXlkSmhNQmdPVnowTnl3UXl3eGRQeDl4bDJjOEJJT3JYRzR6UWdYdnRaRi14cEJ0eUU0RHVFOGNtYjdFLURNQVBHYWJBRFVFd9IBpgFBVV95cUxPUjdCQnhVM2xhRjNfVGt4Vk1Od29sZm05U0w2LVBtZ3ZlNjlSZVg1VmxWZ1JvbEhQR0RlVHRYeGhHLWZsMVBNYkNaTWppd2RVUHBDMTB2NzQxcWFDdmd1NFZHVll0cXFtZXZwRkQyUTNvLXYtQTBWeWwtcFZKQ2Z1cHFsYmFib3hyQ1o3TUJwZEVGajNzNnRxdm4tNGl2RWJNdmx3TlpR?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 28, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-5f12e620a7e7",
     "date": "December 28, 2026",
     "publishedISO": "2026-12-28T15:25:51+00:00",
@@ -2134,81 +2209,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRzVPWEFva1BQN1NSWE44aGhJYnJRT01BUXEwRnVGV3ZlUWo4NFRUUzF4S08wMkprdTFIYWw0d2VnUWhHZTdycGJiUEJhZEM3QzZsYXZvYWRNazhPR0J3T2dFOGZ0LXFETEMyNlpXT21UQmpxYjJEeVBBWUZxY2Q5SF83bjVKWFU1LXJqWGJ3b08xN0I1SkZvLXZB?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 28, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-84151b42f371",
-    "date": "December 28, 2026",
-    "publishedISO": "2026-12-28T01:10:00+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Celtics have a buyout-market weapon other NBA contenders can't touch",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Hardwood Houdini",
-    "summary": "Celtics have a buyout-market weapon other NBA contenders can't touch Hardwood Houdini",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX016bmN2U1hTM3NJMEUwMnBORHNJdklsQkVGVWhUc000S0ZYOVA4dUwxV1lmZlhOeFlrOG9qVUotc3VDMjRRQW50RDA4Ul9DYmJvWU1UVU03XzJma0tka1RFNndLbVAtc2RybnFsb3c2MllCVld2UEd5SEliZjBKeGZYenZReUJqZjdQZHdjaXFNNDFPRWFIdQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
