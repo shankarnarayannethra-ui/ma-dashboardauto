@@ -1,81 +1,6 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
-    "id": "news-1c579419eaef",
-    "date": "January 2, 2027",
-    "publishedISO": "2027-01-02T04:30:57+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Occidental Petroleum: A Cheap Permian Play—and a Potential Takeover Target",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Barron's",
-    "summary": "Occidental Petroleum: A Cheap Permian Play—and a Potential Takeover Target Barron's",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeE5jcTVGQnRILUtuN2lWa3ltbjR0Y1hzbnZjaHFjMm9GUi1BczFZaVItdXE5WjFpUzIxX2VfSDZtWERCLUVoTUwtbGdhQXk4OTl5REFqNGpEZmRKNEVfb3JJWjlyU0lUSWlxRXNodTNORU5vQlpNTERWVk9KNVNlM0VRMWEyLXl1QWl3dzFoNEs?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Jan 2, 2027"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-67de1108ffe4",
     "date": "January 1, 2027",
     "publishedISO": "2027-01-01T23:30:36+00:00",
@@ -226,13 +151,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-bb515a32769d",
-    "date": "December 31, 2026",
-    "publishedISO": "2026-12-31T23:35:00+00:00",
+    "id": "news-ccf5e0faef28",
+    "date": "January 1, 2027",
+    "publishedISO": "2027-01-01T15:06:37+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Sources - Kristaps Porzingis to forgo nearly $20M in buyout with Wizards",
-    "valueBillions": 0.02,
+    "headline": "Is a Draymond Green buyout imminent? What to know following the Anthony Davis trade",
+    "valueBillions": null,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -240,8 +165,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "ESPN",
-    "summary": "Sources - Kristaps Porzingis to forgo nearly $20M in buyout with Wizards ESPN",
+    "sourceName": "Bullets Forever",
+    "summary": "Is a Draymond Green buyout imminent? What to know following the Anthony Davis trade Bullets Forever",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -258,12 +183,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWtoLV9JeFBaeWZ3czVZeVBNTjdiRlRWRzBWeEJ2U0VCSDc1Vmg4c05HYjRjbEtoWWVXdGd6Q1loZG91S2QwS2tHWUNDS1NnbWRBM0pyeUZsSDRFeml6cnlrcW5FeWwzNTM3c0pEQXFKQmtoZFQxZktIemRpb0MzMlpqZ0tsaEZGU3FqTm0zMmlXeTBGMW43M2ZhUQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd0FKZC16RDA2TkpJaUFjZW1XTi1HR01nZE53S3IzN0ZkQ3dobU15MDRoM0hiWEJZX25jM1F3SjZaNnl0aEFOZmdqWVlPOVpxR0paemdNVkNYOVkyX2FaYW5BRXpjRFl4N3FvMGNkamNBbTlfNlZRSkZzSTV1b1JYNTNJY1R5ZFZLR0xWTVk0TkFyOXZudzU3eHFWVlJzWUF1OWpzVkpXQnBKalEzbVBQdHVpaGxLV3BZcnlKV3dwN1JwWjAydE0tVVpTZUduczdPMU11eXBlNDFlNXM?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 31, 2026"
+        "date": "Jan 1, 2027"
       },
       {
         "stage": "Terms verified",
@@ -301,12 +226,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-f0437c4a9d57",
-    "date": "December 31, 2026",
-    "publishedISO": "2026-12-31T22:45:23+00:00",
+    "id": "news-f9d3f13bf35d",
+    "date": "January 1, 2027",
+    "publishedISO": "2027-01-01T13:24:00+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Draymond Green receives bad buyout news after Wizards trade",
+    "headline": "Former Celtics center reaches buyout with new team after Anthony Davis trade",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -315,8 +240,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Yahoo Sports",
-    "summary": "Draymond Green receives bad buyout news after Wizards trade Yahoo Sports",
+    "sourceName": "MassLive",
+    "summary": "Former Celtics center reaches buyout with new team after Anthony Davis trade MassLive",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -333,7 +258,157 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM3pBWnlhWnRpOFVNdlVVTDhDaTV3aHRheTBiaFpLeHZBX0t4bnNBMHFBdmc3N2ZiYklXXzE4bGFQTU02aWNJdmZtSTkwSzczaHA5ZUgtNzBPWDVRZkwwTVVJZ25fSTRfQkE2VjU1N0JkWVlTd0RoUWN0UEFaT2pZeE05b0J6Vl9JQVEyY1M5cDI?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0MwaURidUN4M1ZWM2x4VC12bTJBN0tIWmphYjdzcnRGV3o4dERrbzliODBSdXdmZUdZT1Q0aVVrV0FtSVRwOElsd1Y3T3JGTzVwTFVod1IxdlZlbXhmNVI1ZXNKZFpPallqZXlhYnlZbjlreHFHN3RRZGYwajc1NWFjcndhMnZUT1kzblRCYnNQV3V6Z2RwTGNnYVZESDRBeXpnb3kzZGxOU3d6SFIyZTlwbmNURE1BLUcxdGhqOA?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Jan 1, 2027"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-1c579419eaef",
+    "date": "January 1, 2027",
+    "publishedISO": "2027-01-01T10:00:00+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Occidental Petroleum: A Cheap Permian Play—and a Potential Takeover Target",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Barron's",
+    "summary": "Occidental Petroleum: A Cheap Permian Play—and a Potential Takeover Target Barron's",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeE5jcTVGQnRILUtuN2lWa3ltbjR0Y1hzbnZjaHFjMm9GUi1BczFZaVItdXE5WjFpUzIxX2VfSDZtWERCLUVoTUwtbGdhQXk4OTl5REFqNGpEZmRKNEVfb3JJWjlyU0lUSWlxRXNodTNORU5vQlpNTERWVk9KNVNlM0VRMWEyLXl1QWl3dzFoNEs?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Jan 1, 2027"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-bb515a32769d",
+    "date": "December 31, 2026",
+    "publishedISO": "2026-12-31T23:35:00+00:00",
+    "acquirer": "Potential acquirer",
+    "target": "Potential target",
+    "headline": "Sources - Kristaps Porzingis to forgo nearly $20M in buyout with Wizards",
+    "valueBillions": 0.02,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "ESPN",
+    "summary": "Sources - Kristaps Porzingis to forgo nearly $20M in buyout with Wizards ESPN",
+    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWtoLV9JeFBaeWZ3czVZeVBNTjdiRlRWRzBWeEJ2U0VCSDc1Vmg4c05HYjRjbEtoWWVXdGd6Q1loZG91S2QwS2tHWUNDS1NnbWRBM0pyeUZsSDRFeml6cnlrcW5FeWwzNTM3c0pEQXFKQmtoZFQxZktIemRpb0MzMlpqZ0tsaEZGU3FqTm0zMmlXeTBGMW43M2ZhUQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -901,13 +976,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-f6072f7ca4b3",
+    "id": "news-3db4d3a7dd0b",
     "date": "December 30, 2026",
-    "publishedISO": "2026-12-30T21:20:38+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason",
-    "valueBillions": 11.0,
+    "publishedISO": "2026-12-30T19:48:55+00:00",
+    "acquirer": "Wilson Sonsini Advises Replit on",
+    "target": "Cline",
+    "headline": "Wilson Sonsini Advises Replit on Acquisition of Cline",
+    "valueBillions": null,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -915,8 +990,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Yahoo Finance",
-    "summary": "Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason Yahoo Finance",
+    "sourceName": "Wilson Sonsini",
+    "summary": "Wilson Sonsini Advises Replit on Acquisition of Cline Wilson Sonsini",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -933,7 +1008,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeDdwb3ZZSmtleE41OGI1dlNBTmRpMHozOEhwVUhJNUlqWGpBOFV6aEdOakFHOXo4MXdOTnV1a3BNNVpPbVA3MGpBWGdTdVY3dlM0SlBPUGZCZnphalRGdVF5aVdkM0I0SHlIUVQtek1RZ3lyeWpIX0xnclMtOTA0UlRtQVRvV0FWYWlFcEM1eVNpT2Z1Y0xCUTM0azNaLWgydENhTw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVNDM1JtZF8wTkZHR3AyRE9ibl90U1VwXzlmTmhhSmtXUnlHWWNFV0tRMzI5bXV2NG5TUHFjUmpZeHUyMVhrcDliSVF2SUpNUDFadWs2cE1icVFwSFRPVW5PWU1zQ0RWblBqS2ZzbEd4SmRpUHdVRV93TzZCUldhLXpTLU5RZVJaOTM5M2NFajZvcndBUWc?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1576,81 +1651,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-0b96d3540d00",
-    "date": "December 29, 2026",
-    "publishedISO": "2026-12-29T19:12:52+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "Air taxi company Wisk Aero to lay off hundreds following Archer takeover",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Los Angeles Times",
-    "summary": "Air taxi company Wisk Aero to lay off hundreds following Archer takeover Los Angeles Times",
-    "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value was extracted only when clearly stated in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOUlwVnZ3V0FQV0tPVE5CNkROX2lqd1VfWDJXZ0FtOGk3MG1DbTJDcjgwakE4blF1c3BMQ1VJWGpSZzJoc2QtTTFFLWVNc2M5OXNxdmU4aHVLQVVpQmsxMlN3NjNZd1E2ZkpBbV91bi1xMTkxZW95WTdCOTNiUHVpSkFMcnFURWlKbEhZM1FCTWlxMGZNdkFVd2tEVU5OZUVPNXlud0lYRERrX3d0YXh5eXNma21xanlvSzVtQjFhZw?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 29, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-d78563890286",
     "date": "December 29, 2026",
     "publishedISO": "2026-12-29T19:02:00+00:00",
@@ -1726,13 +1726,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-42520a98dedf",
+    "id": "news-fad77501bcdc",
     "date": "December 29, 2026",
-    "publishedISO": "2026-12-29T14:15:00+00:00",
+    "publishedISO": "2026-12-29T08:00:00+00:00",
     "acquirer": "Potential acquirer",
     "target": "Potential target",
-    "headline": "Entrust acquires Israeli cybersecurity startup PlainID for an estimated $250 million",
-    "valueBillions": 0.25,
+    "headline": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
+    "valueBillions": null,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -1740,8 +1740,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "CTech by Calcalist",
-    "summary": "Entrust acquires Israeli cybersecurity startup PlainID for an estimated $250 million CTech by Calcalist",
+    "sourceName": "The New York Times",
+    "summary": "The U.S. Takeover of Cuba’s Economy Has Already Begun The New York Times",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1758,7 +1758,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpZkJmSktydzh3S2Zqd09ESXZpTVVfT2ZTTzFUOVNKYlRJOUQwQ0ZtdV9JeFBGLVZCbE9uMVpoakQ1Z2tYUndlT3F6cE1xazNEZlQyS2JLTEFQZDZpdDJDY1hkd2RMblNOTXc?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUGtiU1hlU3RDSnZIc2lyRi1fa3gzVlR2MDNXVGVGV05Zd2hPcEQwMTBhNGgxM19rUC04Y2NueDhOc3hrWGI4V3J5ODMxeko2bVY3SWdMRjRmVDloSVFYWWJZNFlKbTdIQ0JZenlKcm5QUTk5TjVIVUxjTHI0SkNMY24taFJyQQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1801,12 +1801,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-fad77501bcdc",
+    "id": "news-400bbb243eba",
     "date": "December 29, 2026",
     "publishedISO": "2026-12-29T08:00:00+00:00",
-    "acquirer": "Potential acquirer",
-    "target": "Potential target",
-    "headline": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
+    "acquirer": "FIBT",
+    "target": "Dominion Bank Complete",
+    "headline": "FIBT and Dominion Bank Complete Merger Transaction",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1815,8 +1815,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "The New York Times",
-    "summary": "The U.S. Takeover of Cuba’s Economy Has Already Begun The New York Times",
+    "sourceName": "First International Bank & Trust",
+    "summary": "FIBT and Dominion Bank Complete Merger Transaction First International Bank & Trust",
     "intent": "This record was detected automatically from a news headline. Review the original reporting before drawing conclusions about strategic intent.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1833,7 +1833,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUGtiU1hlU3RDSnZIc2lyRi1fa3gzVlR2MDNXVGVGV05Zd2hPcEQwMTBhNGgxM19rUC04Y2NueDhOc3hrWGI4V3J5ODMxeko2bVY3SWdMRjRmVDloSVFYWWJZNFlKbTdIQ0JZenlKcm5QUTk5TjVIVUxjTHI0SkNMY24taFJyQQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNExpWmYwSWlvNU1qeHRiUTZhOVdpSVQ2TVJLRmswVVlPYkROUEpsNUFXb0VxVmxueElsaGQySDNJV1UyT2FhY3VwSDdEd1FSNmdYTzdQYnNrbjFMMDhnVmYwYllLVmhmWDhndWdXOEdaeDhkRVdPaFNLcjFLV1NobjZYamc3TTdnbGxtYWVXcmk?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
